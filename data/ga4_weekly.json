@@ -1,83 +1,90 @@
 {
-  "generated_at": "2026-11-29T01:55:07.396739+00:00",
-  "source_generated_at": "2026-11-29T01:55:07.327963+00:00",
+  "generated_at": "2026-11-29T17:29:54.284945+00:00",
+  "source_generated_at": "2026-11-29T17:29:54.225597+00:00",
   "window": {
     "current": {
-      "start": "20261122",
-      "end": "20261128"
+      "start": "20261123",
+      "end": "20261129"
     },
     "previous": {
-      "start": "20261115",
-      "end": "20261121"
+      "start": "20261116",
+      "end": "20261122"
     }
   },
   "summary": {
     "sessions": {
-      "current": 614,
-      "previous": 363,
-      "change_pct": 69.1
+      "current": 605,
+      "previous": 375,
+      "change_pct": 61.3
     },
     "totalUsers": {
-      "current": 536,
-      "previous": 306,
-      "change_pct": 75.2
+      "current": 535,
+      "previous": 312,
+      "change_pct": 71.5
     },
     "newUsers": {
-      "current": 410,
-      "previous": 202,
-      "change_pct": 103.0
+      "current": 405,
+      "previous": 212,
+      "change_pct": 91.0
     },
     "screenPageViews": {
-      "current": 2869,
-      "previous": 1868,
-      "change_pct": 53.6
+      "current": 2685,
+      "previous": 2032,
+      "change_pct": 32.1
     },
     "engagementRate": {
-      "current": 0.5058,
-      "previous": 0.6051,
-      "change_pct": -16.4
+      "current": 0.4797,
+      "previous": 0.6193,
+      "change_pct": -22.5
     },
     "averageSessionDuration": {
-      "current": 181.9117,
-      "previous": 172.2157,
-      "change_pct": 5.6
+      "current": 161.9073,
+      "previous": 183.4993,
+      "change_pct": -11.8
     }
   },
   "by_channel": [
     {
       "channel": "Direct",
-      "current": 405,
-      "previous": 208,
-      "change_pct": 94.7,
-      "share_pct": 66.0
+      "current": 407,
+      "previous": 212,
+      "change_pct": 92.0,
+      "share_pct": 66.9
     },
     {
       "channel": "Organic Search",
-      "current": 154,
-      "previous": 126,
-      "change_pct": 22.2,
-      "share_pct": 25.1
+      "current": 152,
+      "previous": 122,
+      "change_pct": 24.6,
+      "share_pct": 25.0
     },
     {
       "channel": "Organic Social",
-      "current": 29,
-      "previous": 19,
-      "change_pct": 52.6,
-      "share_pct": 4.7
-    },
-    {
-      "channel": "Referral",
-      "current": 14,
-      "previous": 0,
-      "change_pct": null,
-      "share_pct": 2.3
+      "current": 20,
+      "previous": 29,
+      "change_pct": -31.0,
+      "share_pct": 3.3
     },
     {
       "channel": "AI Assistant",
-      "current": 10,
+      "current": 11,
       "previous": 6,
-      "change_pct": 66.7,
-      "share_pct": 1.6
+      "change_pct": 83.3,
+      "share_pct": 1.8
+    },
+    {
+      "channel": "Referral",
+      "current": 11,
+      "previous": 3,
+      "change_pct": 266.7,
+      "share_pct": 1.8
+    },
+    {
+      "channel": "Unassigned",
+      "current": 5,
+      "previous": 0,
+      "change_pct": null,
+      "share_pct": 0.8
     },
     {
       "channel": "Email",
@@ -85,85 +92,78 @@
       "previous": 3,
       "change_pct": -33.3,
       "share_pct": 0.3
-    },
-    {
-      "channel": "Unassigned",
-      "current": 0,
-      "previous": 1,
-      "change_pct": -100.0,
-      "share_pct": 0.0
     }
   ],
   "weekly_trend": [
     {
-      "week_start": "20261004",
-      "week_end": "20261010",
-      "sessions": 585,
-      "totalUsers": 484,
-      "newUsers": 313,
-      "screenPageViews": 4147
+      "week_start": "20261005",
+      "week_end": "20261011",
+      "sessions": 608,
+      "totalUsers": 505,
+      "newUsers": 334,
+      "screenPageViews": 4334
     },
     {
-      "week_start": "20261011",
-      "week_end": "20261017",
-      "sessions": 613,
-      "totalUsers": 520,
-      "newUsers": 330,
-      "screenPageViews": 3810
+      "week_start": "20261012",
+      "week_end": "20261018",
+      "sessions": 598,
+      "totalUsers": 508,
+      "newUsers": 321,
+      "screenPageViews": 3644
     },
     {
-      "week_start": "20261018",
-      "week_end": "20261024",
-      "sessions": 484,
-      "totalUsers": 416,
-      "newUsers": 261,
-      "screenPageViews": 2680
+      "week_start": "20261019",
+      "week_end": "20261025",
+      "sessions": 470,
+      "totalUsers": 406,
+      "newUsers": 254,
+      "screenPageViews": 2652
     },
     {
-      "week_start": "20261025",
-      "week_end": "20261031",
-      "sessions": 491,
-      "totalUsers": 417,
-      "newUsers": 259,
-      "screenPageViews": 2937
+      "week_start": "20261026",
+      "week_end": "20261101",
+      "sessions": 485,
+      "totalUsers": 412,
+      "newUsers": 256,
+      "screenPageViews": 2956
     },
     {
-      "week_start": "20261101",
-      "week_end": "20261107",
-      "sessions": 381,
-      "totalUsers": 338,
+      "week_start": "20261102",
+      "week_end": "20261108",
+      "sessions": 382,
+      "totalUsers": 340,
       "newUsers": 210,
-      "screenPageViews": 3141
+      "screenPageViews": 3101
     },
     {
-      "week_start": "20261108",
-      "week_end": "20261114",
-      "sessions": 391,
-      "totalUsers": 341,
-      "newUsers": 215,
-      "screenPageViews": 2220
+      "week_start": "20261109",
+      "week_end": "20261115",
+      "sessions": 401,
+      "totalUsers": 349,
+      "newUsers": 223,
+      "screenPageViews": 2286
     },
     {
-      "week_start": "20261115",
-      "week_end": "20261121",
-      "sessions": 363,
-      "totalUsers": 306,
-      "newUsers": 202,
-      "screenPageViews": 1868
+      "week_start": "20261116",
+      "week_end": "20261122",
+      "sessions": 375,
+      "totalUsers": 312,
+      "newUsers": 212,
+      "screenPageViews": 2032
     },
     {
-      "week_start": "20261122",
-      "week_end": "20261128",
-      "sessions": 614,
-      "totalUsers": 536,
-      "newUsers": 410,
-      "screenPageViews": 2869
+      "week_start": "20261123",
+      "week_end": "20261129",
+      "sessions": 605,
+      "totalUsers": 535,
+      "newUsers": 405,
+      "screenPageViews": 2685
     }
   ],
   "instagram_referral": {
-    "current": 10,
-    "previous": 6,
-    "change_pct": 66.7,
-    "share_of_sessions_pct": 1.6
+    "current": 9,
+    "previous": 8,
+    "change_pct": 12.5,
+    "share_of_sessions_pct": 1.5
   }
 }
