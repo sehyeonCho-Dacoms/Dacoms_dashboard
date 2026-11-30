@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-29T17:29:54.305623+00:00",
-  "source_generated_at": "2026-11-29T17:29:54.225597+00:00",
+  "generated_at": "2026-11-30T02:31:40.522608+00:00",
+  "source_generated_at": "2026-11-30T02:31:40.404785+00:00",
   "yesterday": {
     "date": "20261129",
-    "sessions": 44,
-    "totalUsers": 43,
-    "newUsers": 32,
-    "engagementRate": 0.4773,
-    "averageSessionDuration": 105.3,
+    "sessions": 52,
+    "totalUsers": 48,
+    "newUsers": 38,
+    "engagementRate": 0.5769,
+    "averageSessionDuration": 257.3,
     "sessions_prev_day": 41,
-    "sessions_dod_pct": 7.3
+    "sessions_dod_pct": 26.8
   },
   "week": {
     "sessions": {
-      "current": 605,
+      "current": 613,
       "previous": 375,
-      "change_pct": 61.3
+      "change_pct": 63.5
     },
     "totalUsers": {
-      "current": 535,
+      "current": 540,
       "previous": 312,
-      "change_pct": 71.5
+      "change_pct": 73.1
     },
     "newUsers": {
-      "current": 405,
+      "current": 411,
       "previous": 212,
-      "change_pct": 91.0
+      "change_pct": 93.9
     },
     "screenPageViews": {
-      "current": 2685,
+      "current": 2828,
       "previous": 2032,
-      "change_pct": 32.1
+      "change_pct": 39.2
     },
     "engagementRate": {
-      "current": 0.4797,
+      "current": 0.4939,
       "previous": 0.6193,
-      "change_pct": -22.5
+      "change_pct": -20.2
     },
     "averageSessionDuration": {
-      "current": 161.9073,
+      "current": 183.6237,
       "previous": 183.4993,
-      "change_pct": -11.8
+      "change_pct": 0.1
     }
   },
   "window": {
@@ -57,17 +57,17 @@
   "channels": [
     {
       "channel": "Direct",
-      "current": 407,
+      "current": 413,
       "previous": 212,
-      "change_pct": 92.0,
-      "share_pct": 66.9
+      "change_pct": 94.8,
+      "share_pct": 67.4
     },
     {
       "channel": "Organic Search",
-      "current": 152,
+      "current": 156,
       "previous": 122,
-      "change_pct": 24.6,
-      "share_pct": 25.0
+      "change_pct": 27.9,
+      "share_pct": 25.4
     },
     {
       "channel": "Organic Social",
@@ -91,11 +91,11 @@
       "share_pct": 1.8
     },
     {
-      "channel": "Unassigned",
-      "current": 5,
-      "previous": 0,
-      "change_pct": null,
-      "share_pct": 0.8
+      "channel": "Email",
+      "current": 2,
+      "previous": 3,
+      "change_pct": -33.3,
+      "share_pct": 0.3
     }
   ],
   "instagram_referral": {
@@ -164,10 +164,10 @@
     {
       "week_start": "20261123",
       "week_end": "20261129",
-      "sessions": 605,
-      "totalUsers": 535,
-      "newUsers": 405,
-      "screenPageViews": 2685
+      "sessions": 613,
+      "totalUsers": 540,
+      "newUsers": 411,
+      "screenPageViews": 2828
     }
   ],
   "measurement": {
@@ -188,7 +188,7 @@
         "counts": [
           33,
           13,
-          32
+          60
         ],
         "alive": true
       },
@@ -203,7 +203,7 @@
         "counts": [
           122,
           30,
-          93
+          154
         ],
         "alive": true
       },
@@ -218,9 +218,9 @@
         "counts": [
           0,
           3,
-          0
+          3
         ],
-        "alive": false
+        "alive": true
       },
       {
         "event": "apply_resume_selected",
@@ -233,9 +233,9 @@
         "counts": [
           0,
           1,
-          0
+          1
         ],
-        "alive": false
+        "alive": true
       },
       {
         "event": "apply_click_final",
@@ -248,9 +248,9 @@
         "counts": [
           0,
           1,
-          0
+          1
         ],
-        "alive": false
+        "alive": true
       },
       {
         "event": "sign_up_start",
@@ -278,7 +278,7 @@
         "counts": [
           0,
           2,
-          1
+          5
         ],
         "alive": true
       },
@@ -293,7 +293,7 @@
         "counts": [
           0,
           2,
-          1
+          2
         ],
         "alive": true
       },
@@ -314,13 +314,10 @@
       }
     ],
     "broken": [
-      "지원 시작",
-      "이력서 선택",
-      "최종 지원",
       "가입 시작"
     ]
   },
   "alerts": [
-    "계측 끊김 의심 — 지원 시작, 이력서 선택, 최종 지원, 가입 시작 (20261129 0건)"
+    "계측 끊김 의심 — 가입 시작 (20261129 0건)"
   ]
 }
