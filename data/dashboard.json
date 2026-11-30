@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T02:31:31",
+  "generatedAt": "2026-11-30T22:08:47",
   "kpis": {
-    "collected": 130,
-    "uploadReady": 23,
+    "collected": 133,
+    "uploadReady": 24,
     "uploadReadyPct": 18,
-    "hotLeads": 0,
-    "pipelineValue": 0,
-    "pipelineValueLabel": "₩0만"
+    "hotLeads": 1,
+    "pipelineValue": 39900,
+    "pipelineValueLabel": "₩4.0억"
   },
   "jobs": [
     {
@@ -400,6 +400,23 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73324"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한스쿼시연맹] 2027-28 국가대표 전담팀(체력트레이너) 최종합격후보자 공고",
+      "role": "코치/트레이너",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 71,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "연맹"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73441"
     },
     {
       "platform": "대한체육회",
@@ -2219,20 +2236,54 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73424"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한루지경기연맹]2026년 정규직(사무행정) 공개채용 안내",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "연맹"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73447"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "레슬링 국가대표 지도자(감독,코치) 공개채용 최종 합격자 공고",
+      "role": "코치/트레이너",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73443"
     }
   ],
   "leads": [
     {
       "company": "대한체육회",
       "sector": "협회",
-      "open": 130,
-      "growth": "±0",
+      "open": 133,
+      "growth": "+3",
       "senior": 0,
-      "tier": "Warm",
-      "score": 52,
-      "fee": 39000,
+      "tier": "Hot",
+      "score": 65,
+      "fee": 39900,
       "stage": "신규",
-      "signal": "130개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼"
+      "signal": "3건↑ 채용 확대 중(스케일업 신호) · 133개 직무 동시 채용 — 스케일업 정황"
     }
   ],
   "actions": {
@@ -2261,33 +2312,33 @@
     ],
     "demand": [
       {
-        "pr": "P1",
-        "title": "대한체육회 헤드헌팅 접촉",
-        "company": "예상 수수료 ₩39,000만",
-        "why": "130개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼",
-        "cta": "콜드 아웃리치"
+        "pr": "P0",
+        "title": "대한체육회 헤드헌팅 계약 제안",
+        "company": "예상 수수료 ₩39,900만",
+        "why": "3건↑ 채용 확대 중(스케일업 신호) · 133개 직무 동시 채용 — 스케일업 정황",
+        "cta": "제안서 발송"
       }
     ]
   },
   "trends": {
     "role": {
-      "기타": 91,
-      "코치/트레이너": 36,
+      "기타": 92,
+      "코치/트레이너": 38,
       "데이터": 2,
       "운영": 1
     },
     "size": {
-      "공공/협회": 130
+      "공공/협회": 133
     },
     "platform": {
-      "대한체육회": 130
+      "대한체육회": 133
     },
     "sector": {
-      "협회": 130
+      "협회": 133
     },
     "level": {
       "신입~주니어": 0,
-      "미들(3~5년)": 130,
+      "미들(3~5년)": 133,
       "시니어(5년+)": 0
     },
     "weekly": {
@@ -2309,7 +2360,7 @@
         3,
         15,
         6,
-        3
+        6
       ],
       "uploadReady": [
         5,
@@ -2319,7 +2370,7 @@
         2,
         4,
         2,
-        0
+        1
       ]
     }
   }
