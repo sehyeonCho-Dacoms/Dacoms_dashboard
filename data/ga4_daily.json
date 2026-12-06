@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:50:09.762641+00:00",
+  "generated_at": "2026-12-06T02:09:48.085800+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261205",
-      "sessions": 51,
-      "totalUsers": 48,
-      "newUsers": 39,
-      "screenPageViews": 171,
+      "sessions": 54,
+      "totalUsers": 51,
+      "newUsers": 41,
+      "screenPageViews": 175,
       "engagementRate": 0.3333,
-      "averageSessionDuration": 55.7077
+      "averageSessionDuration": 76.8688
     }
   ],
   "by_channel": [
@@ -1911,8 +1911,8 @@
     {
       "date": "20261205",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 35,
-      "totalUsers": 34
+      "sessions": 37,
+      "totalUsers": 36
     },
     {
       "date": "20261205",
@@ -1922,13 +1922,13 @@
     },
     {
       "date": "20261205",
-      "sessionDefaultChannelGroup": "Organic Social",
+      "sessionDefaultChannelGroup": "AI Assistant",
       "sessions": 1,
       "totalUsers": 1
     },
     {
       "date": "20261205",
-      "sessionDefaultChannelGroup": "Unassigned",
+      "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 1,
       "totalUsers": 1
     }
@@ -4536,7 +4536,7 @@
       "date": "20261205",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 35
+      "sessions": 37
     },
     {
       "date": "20261205",
@@ -4552,8 +4552,8 @@
     },
     {
       "date": "20261205",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
+      "sessionSource": "chatgpt.com",
+      "sessionMedium": "ai-assistant",
       "sessions": 1
     },
     {
@@ -5282,12 +5282,12 @@
     {
       "date": "20261205",
       "deviceCategory": "desktop",
-      "sessions": 28
+      "sessions": 30
     },
     {
       "date": "20261205",
       "deviceCategory": "mobile",
-      "sessions": 23
+      "sessions": 24
     }
   ],
   "events": [
@@ -9274,32 +9274,32 @@
     {
       "date": "20261205",
       "eventName": "page_view",
-      "eventCount": 171
+      "eventCount": 175
     },
     {
       "date": "20261205",
       "eventName": "user_engagement",
-      "eventCount": 140
+      "eventCount": 141
     },
     {
       "date": "20261205",
       "eventName": "recruit_list_view",
-      "eventCount": 73
+      "eventCount": 75
     },
     {
       "date": "20261205",
       "eventName": "scroll",
-      "eventCount": 66
+      "eventCount": 67
     },
     {
       "date": "20261205",
       "eventName": "session_start",
-      "eventCount": 51
+      "eventCount": 54
     },
     {
       "date": "20261205",
       "eventName": "first_visit",
-      "eventCount": 39
+      "eventCount": 41
     },
     {
       "date": "20261205",
@@ -9325,8 +9325,8 @@
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 7997,
-      "userEngagementDuration": 77379
+      "screenPageViews": 7999,
+      "userEngagementDuration": 77389
     },
     {
       "pagePath": "/main/main.do",
@@ -9340,7 +9340,7 @@
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 2351,
+      "screenPageViews": 2353,
       "userEngagementDuration": 7073
     },
     {

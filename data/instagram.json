@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T17:50:21.8784117Z",
+  "generatedAt": "2026-12-06T02:10:05.5137357Z",
   "account": {
     "username": "drafton.co.kr",
     "id": "28961157813485354",
     "accountType": "BUSINESS",
     "mediaCount": 855,
-    "followersCount": 11668
+    "followersCount": 11670
   },
   "media": [
     {
@@ -15,8 +15,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghleSlhvSk/",
       "timestamp": "2026-12-04T11:21:45+00:00",
-      "views": 6843,
-      "reach": 3108,
+      "views": 6918,
+      "reach": 3150,
       "saved": 3,
       "shares": 2
     },
@@ -27,8 +27,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghJyavhpdx/",
       "timestamp": "2026-12-04T07:19:49+00:00",
-      "views": 8651,
-      "reach": 3954,
+      "views": 8715,
+      "reach": 3968,
       "saved": 2,
       "shares": 1
     },
@@ -77,8 +77,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghleSlhvSk/",
       "timestamp": "2026-12-04T11:21:45+00:00",
-      "views": 6843,
-      "reach": 3108,
+      "views": 6918,
+      "reach": 3150,
       "saved": 3,
       "shares": 2
     },
@@ -89,8 +89,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghJyavhpdx/",
       "timestamp": "2026-12-04T07:19:49+00:00",
-      "views": 8651,
-      "reach": 3954,
+      "views": 8715,
+      "reach": 3968,
       "saved": 2,
       "shares": 1
     },
@@ -306,7 +306,7 @@
       "permalink": "https://www.instagram.com/p/DeY-9NPD9-M/",
       "timestamp": "2026-10-12T10:08:25+00:00",
       "views": 26348,
-      "reach": 10644,
+      "reach": 10646,
       "saved": 518,
       "shares": 213
     },
@@ -318,7 +318,7 @@
       "permalink": "https://www.instagram.com/p/DeOi5Kbj9k1/",
       "timestamp": "2026-10-08T08:50:47+00:00",
       "views": 25142,
-      "reach": 8815,
+      "reach": 8816,
       "saved": 227,
       "shares": 92
     },
@@ -372,10 +372,10 @@
     }
   ],
   "brief": {
-    "date": "2026-12-05",
-    "followers": 11668,
-    "followersDelta": -5,
-    "summary": "팔로워 11668명 (▼ 전일 대비 5 명 감소). 최근 5개 게시물 평균 조회수 14034회, 도달 합계 28418회, 저장+공유 합계 224회. 최고 성과: '⠀ 🏃 마라톤을 꼭 서울에서 열어야 할까? 참가자가 많은 곳, 교통이 …' (조회수 23580회)",
+    "date": "2026-12-06",
+    "followers": 11670,
+    "followersDelta": 2,
+    "summary": "팔로워 11670명 (▲ 전일 대비 2 명 증가). 최근 5개 게시물 평균 조회수 14062회, 도달 합계 28474회, 저장+공유 합계 224회. 최고 성과: '⠀ 🏃 마라톤을 꼭 서울에서 열어야 할까? 참가자가 많은 곳, 교통이 …' (조회수 23580회)",
     "topPost": {
       "caption": "⠀ 🏃 마라톤을 꼭 서울에서 열어야 할까? 참가자가 많은 곳, 교통이 …",
       "views": 23580,
@@ -383,10 +383,6 @@
     }
   },
   "followerHistory": [
-    {
-      "date": "2026-10-06",
-      "followers": 11299
-    },
     {
       "date": "2026-10-07",
       "followers": 11378
@@ -622,20 +618,15 @@
     {
       "date": "2026-12-05",
       "followers": 11668
+    },
+    {
+      "date": "2026-12-06",
+      "followers": 11670
     }
   ],
   "surging": null,
   "engagedDemographics": {},
   "analysisHistory": [
-    {
-      "date": "2026-10-06",
-      "followers": 11299,
-      "viewsAvg": 18648.0,
-      "reachSum": 37019.0,
-      "engagementSum": 1060.0,
-      "topCategory": "마케팅",
-      "surgingCount": 0
-    },
     {
       "date": "2026-10-07",
       "followers": 11378,
@@ -1163,6 +1154,15 @@
       "followers": 11668,
       "viewsAvg": 14034.0,
       "reachSum": 28418.0,
+      "engagementSum": 224.0,
+      "topCategory": "마케팅",
+      "surgingCount": 0
+    },
+    {
+      "date": "2026-12-06",
+      "followers": 11670,
+      "viewsAvg": 14062.0,
+      "reachSum": 28474.0,
       "engagementSum": 224.0,
       "topCategory": "마케팅",
       "surgingCount": 0

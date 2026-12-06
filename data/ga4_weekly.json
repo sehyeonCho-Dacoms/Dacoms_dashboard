@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T17:50:09.822284+00:00",
-  "source_generated_at": "2026-12-05T17:50:09.762641+00:00",
+  "generated_at": "2026-12-06T02:09:48.155826+00:00",
+  "source_generated_at": "2026-12-06T02:09:48.085800+00:00",
   "window": {
     "current": {
       "start": "20261129",
@@ -13,24 +13,24 @@
   },
   "summary": {
     "sessions": {
-      "current": 536,
+      "current": 539,
       "previous": 614,
-      "change_pct": -12.7
+      "change_pct": -12.2
     },
     "totalUsers": {
-      "current": 473,
+      "current": 476,
       "previous": 536,
-      "change_pct": -11.8
+      "change_pct": -11.2
     },
     "newUsers": {
-      "current": 339,
+      "current": 341,
       "previous": 410,
-      "change_pct": -17.3
+      "change_pct": -16.8
     },
     "screenPageViews": {
-      "current": 2778,
+      "current": 2782,
       "previous": 2869,
-      "change_pct": -3.2
+      "change_pct": -3.0
     },
     "engagementRate": {
       "current": 0.5263,
@@ -38,25 +38,25 @@
       "change_pct": 4.1
     },
     "averageSessionDuration": {
-      "current": 182.5418,
+      "current": 185.5648,
       "previous": 181.9117,
-      "change_pct": 0.3
+      "change_pct": 2.0
     }
   },
   "by_channel": [
     {
       "channel": "Direct",
-      "current": 349,
+      "current": 351,
       "previous": 405,
-      "change_pct": -13.8,
-      "share_pct": 65.0
+      "change_pct": -13.3,
+      "share_pct": 65.1
     },
     {
       "channel": "Organic Search",
       "current": 152,
       "previous": 154,
       "change_pct": -1.3,
-      "share_pct": 28.3
+      "share_pct": 28.2
     },
     {
       "channel": "Organic Social",
@@ -67,10 +67,10 @@
     },
     {
       "channel": "AI Assistant",
-      "current": 10,
+      "current": 11,
       "previous": 10,
-      "change_pct": 0.0,
-      "share_pct": 1.9
+      "change_pct": 10.0,
+      "share_pct": 2.0
     },
     {
       "channel": "Referral",
@@ -81,10 +81,10 @@
     },
     {
       "channel": "Unassigned",
-      "current": 5,
+      "current": 4,
       "previous": 0,
       "change_pct": null,
-      "share_pct": 0.9
+      "share_pct": 0.7
     },
     {
       "channel": "Email",
@@ -154,10 +154,10 @@
     {
       "week_start": "20261129",
       "week_end": "20261205",
-      "sessions": 536,
-      "totalUsers": 473,
-      "newUsers": 339,
-      "screenPageViews": 2778
+      "sessions": 539,
+      "totalUsers": 476,
+      "newUsers": 341,
+      "screenPageViews": 2782
     }
   ],
   "instagram_referral": {
