@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:43:11.932236+00:00",
+  "generated_at": "2026-12-07T02:20:41.717752+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261206",
-      "sessions": 53,
-      "totalUsers": 49,
+      "sessions": 54,
+      "totalUsers": 50,
       "newUsers": 33,
-      "screenPageViews": 182,
-      "engagementRate": 0.3774,
-      "averageSessionDuration": 50.4291
+      "screenPageViews": 183,
+      "engagementRate": 0.3889,
+      "averageSessionDuration": 68.0628
     }
   ],
   "by_channel": [
@@ -1911,14 +1911,8 @@
     {
       "date": "20261206",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 17,
-      "totalUsers": 15
-    },
-    {
-      "date": "20261206",
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 2,
-      "totalUsers": 2
+      "sessions": 18,
+      "totalUsers": 16
     },
     {
       "date": "20261206",
@@ -4536,13 +4530,7 @@
       "date": "20261206",
       "sessionSource": "m.search.naver.com",
       "sessionMedium": "referral",
-      "sessions": 4
-    },
-    {
-      "date": "20261206",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 2
+      "sessions": 5
     },
     {
       "date": "20261206",
@@ -5282,7 +5270,7 @@
     {
       "date": "20261206",
       "deviceCategory": "mobile",
-      "sessions": 17
+      "sessions": 18
     },
     {
       "date": "20261206",
@@ -9239,12 +9227,12 @@
     {
       "date": "20261206",
       "eventName": "page_view",
-      "eventCount": 182
+      "eventCount": 183
     },
     {
       "date": "20261206",
       "eventName": "user_engagement",
-      "eventCount": 130
+      "eventCount": 131
     },
     {
       "date": "20261206",
@@ -9254,12 +9242,12 @@
     {
       "date": "20261206",
       "eventName": "session_start",
-      "eventCount": 53
+      "eventCount": 54
     },
     {
       "date": "20261206",
       "eventName": "scroll",
-      "eventCount": 52
+      "eventCount": 53
     },
     {
       "date": "20261206",
@@ -9300,8 +9288,8 @@
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 5143,
-      "userEngagementDuration": 40953
+      "screenPageViews": 5144,
+      "userEngagementDuration": 40991
     },
     {
       "pagePath": "/recruit/recruitView.do",
