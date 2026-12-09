@@ -1,18 +1,9 @@
 {
-  "generated_at": "2026-12-08T21:13:21.010687+00:00",
+  "generated_at": "2026-12-09T23:56:53.006338+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
   "daily": [
-    {
-      "date": "20261014",
-      "sessions": 108,
-      "totalUsers": 86,
-      "newUsers": 56,
-      "screenPageViews": 754,
-      "engagementRate": 0.7593,
-      "averageSessionDuration": 266.3643
-    },
     {
       "date": "20261015",
       "sessions": 73,
@@ -505,35 +496,20 @@
       "totalUsers": 59,
       "newUsers": 37,
       "screenPageViews": 317,
+      "engagementRate": 0.5606,
+      "averageSessionDuration": 130.0647
+    },
+    {
+      "date": "20261209",
+      "sessions": 88,
+      "totalUsers": 74,
+      "newUsers": 54,
+      "screenPageViews": 415,
       "engagementRate": 0.5455,
-      "averageSessionDuration": 119.1739
+      "averageSessionDuration": 93.8041
     }
   ],
   "by_channel": [
-    {
-      "date": "20261014",
-      "sessionDefaultChannelGroup": "Direct",
-      "sessions": 61,
-      "totalUsers": 56
-    },
-    {
-      "date": "20261014",
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 39,
-      "totalUsers": 29
-    },
-    {
-      "date": "20261014",
-      "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 6,
-      "totalUsers": 3
-    },
-    {
-      "date": "20261014",
-      "sessionDefaultChannelGroup": "AI Assistant",
-      "sessions": 2,
-      "totalUsers": 1
-    },
     {
       "date": "20261015",
       "sessionDefaultChannelGroup": "Direct",
@@ -1899,20 +1875,14 @@
     {
       "date": "20261208",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 43,
-      "totalUsers": 39
+      "sessions": 44,
+      "totalUsers": 40
     },
     {
       "date": "20261208",
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 16,
       "totalUsers": 13
-    },
-    {
-      "date": "20261208",
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 6,
-      "totalUsers": 6
     },
     {
       "date": "20261208",
@@ -1925,57 +1895,45 @@
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 1,
       "totalUsers": 1
+    },
+    {
+      "date": "20261208",
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 1,
+      "totalUsers": 1
+    },
+    {
+      "date": "20261209",
+      "sessionDefaultChannelGroup": "Direct",
+      "sessions": 42,
+      "totalUsers": 39
+    },
+    {
+      "date": "20261209",
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 37,
+      "totalUsers": 29
+    },
+    {
+      "date": "20261209",
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 13,
+      "totalUsers": 12
+    },
+    {
+      "date": "20261209",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 5,
+      "totalUsers": 5
+    },
+    {
+      "date": "20261209",
+      "sessionDefaultChannelGroup": "AI Assistant",
+      "sessions": 1,
+      "totalUsers": 1
     }
   ],
   "by_source": [
-    {
-      "date": "20261014",
-      "sessionSource": "(direct)",
-      "sessionMedium": "(none)",
-      "sessions": 61
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "google",
-      "sessionMedium": "organic",
-      "sessions": 28
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "m.search.naver.com",
-      "sessionMedium": "referral",
-      "sessions": 7
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "naver",
-      "sessionMedium": "organic",
-      "sessions": 4
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "accounts.kakao.com",
-      "sessionMedium": "referral",
-      "sessions": 3
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "chatgpt.com",
-      "sessionMedium": "ai-assistant",
-      "sessions": 2
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "ig",
-      "sessionMedium": "social",
-      "sessions": 2
-    },
-    {
-      "date": "20261014",
-      "sessionSource": "l.instagram.com",
-      "sessionMedium": "referral",
-      "sessions": 1
-    },
     {
       "date": "20261015",
       "sessionSource": "(direct)",
@@ -4476,19 +4434,13 @@
       "date": "20261208",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 43
+      "sessions": 44
     },
     {
       "date": "20261208",
       "sessionSource": "google",
       "sessionMedium": "organic",
       "sessions": 15
-    },
-    {
-      "date": "20261208",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 5
     },
     {
       "date": "20261208",
@@ -4519,24 +4471,63 @@
       "sessionSource": "tistory",
       "sessionMedium": "blog",
       "sessions": 1
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "(direct)",
+      "sessionMedium": "(none)",
+      "sessions": 42
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "google",
+      "sessionMedium": "organic",
+      "sessions": 26
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "(not set)",
+      "sessionMedium": "(not set)",
+      "sessions": 12
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "naver",
+      "sessionMedium": "organic",
+      "sessions": 7
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "m.search.naver.com",
+      "sessionMedium": "referral",
+      "sessions": 4
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "facebook.com",
+      "sessionMedium": "referral",
+      "sessions": 3
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "ig",
+      "sessionMedium": "social",
+      "sessions": 2
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "gemini.google.com",
+      "sessionMedium": "ai-assistant",
+      "sessions": 1
+    },
+    {
+      "date": "20261209",
+      "sessionSource": "tistory",
+      "sessionMedium": "blog",
+      "sessions": 1
     }
   ],
   "by_device": [
-    {
-      "date": "20261014",
-      "deviceCategory": "desktop",
-      "sessions": 70
-    },
-    {
-      "date": "20261014",
-      "deviceCategory": "mobile",
-      "sessions": 36
-    },
-    {
-      "date": "20261014",
-      "deviceCategory": "tablet",
-      "sessions": 2
-    },
     {
       "date": "20261015",
       "deviceCategory": "desktop",
@@ -5251,94 +5242,24 @@
       "date": "20261208",
       "deviceCategory": "tablet",
       "sessions": 1
+    },
+    {
+      "date": "20261209",
+      "deviceCategory": "desktop",
+      "sessions": 66
+    },
+    {
+      "date": "20261209",
+      "deviceCategory": "mobile",
+      "sessions": 21
+    },
+    {
+      "date": "20261209",
+      "deviceCategory": "tablet",
+      "sessions": 1
     }
   ],
   "events": [
-    {
-      "date": "20261014",
-      "eventName": "page_view",
-      "eventCount": 754
-    },
-    {
-      "date": "20261014",
-      "eventName": "user_engagement",
-      "eventCount": 709
-    },
-    {
-      "date": "20261014",
-      "eventName": "scroll",
-      "eventCount": 451
-    },
-    {
-      "date": "20261014",
-      "eventName": "recruit_list_view",
-      "eventCount": 225
-    },
-    {
-      "date": "20261014",
-      "eventName": "session_start",
-      "eventCount": 107
-    },
-    {
-      "date": "20261014",
-      "eventName": "recruit_view",
-      "eventCount": 93
-    },
-    {
-      "date": "20261014",
-      "eventName": "form_submit",
-      "eventCount": 82
-    },
-    {
-      "date": "20261014",
-      "eventName": "form_start",
-      "eventCount": 81
-    },
-    {
-      "date": "20261014",
-      "eventName": "first_visit",
-      "eventCount": 56
-    },
-    {
-      "date": "20261014",
-      "eventName": "resume_edit_start",
-      "eventCount": 6
-    },
-    {
-      "date": "20261014",
-      "eventName": "resume_save_click",
-      "eventCount": 6
-    },
-    {
-      "date": "20261014",
-      "eventName": "login",
-      "eventCount": 4
-    },
-    {
-      "date": "20261014",
-      "eventName": "sign_up_start",
-      "eventCount": 4
-    },
-    {
-      "date": "20261014",
-      "eventName": "apply_start",
-      "eventCount": 3
-    },
-    {
-      "date": "20261014",
-      "eventName": "join",
-      "eventCount": 3
-    },
-    {
-      "date": "20261014",
-      "eventName": "click",
-      "eventCount": 1
-    },
-    {
-      "date": "20261014",
-      "eventName": "resume_new_start",
-      "eventCount": 1
-    },
     {
       "date": "20261015",
       "eventName": "page_view",
@@ -9228,123 +9149,208 @@
       "date": "20261208",
       "eventName": "login",
       "eventCount": 1
+    },
+    {
+      "date": "20261209",
+      "eventName": "page_view",
+      "eventCount": 415
+    },
+    {
+      "date": "20261209",
+      "eventName": "user_engagement",
+      "eventCount": 316
+    },
+    {
+      "date": "20261209",
+      "eventName": "scroll",
+      "eventCount": 288
+    },
+    {
+      "date": "20261209",
+      "eventName": "recruit_list_view",
+      "eventCount": 120
+    },
+    {
+      "date": "20261209",
+      "eventName": "session_start",
+      "eventCount": 93
+    },
+    {
+      "date": "20261209",
+      "eventName": "first_visit",
+      "eventCount": 54
+    },
+    {
+      "date": "20261209",
+      "eventName": "recruit_view",
+      "eventCount": 44
+    },
+    {
+      "date": "20261209",
+      "eventName": "form_start",
+      "eventCount": 42
+    },
+    {
+      "date": "20261209",
+      "eventName": "form_submit",
+      "eventCount": 40
+    },
+    {
+      "date": "20261209",
+      "eventName": "resume_save_click",
+      "eventCount": 26
+    },
+    {
+      "date": "20261209",
+      "eventName": "resume_edit_start",
+      "eventCount": 12
+    },
+    {
+      "date": "20261209",
+      "eventName": "login",
+      "eventCount": 3
+    },
+    {
+      "date": "20261209",
+      "eventName": "resume_new_start",
+      "eventCount": 3
+    },
+    {
+      "date": "20261209",
+      "eventName": "sign_up_start",
+      "eventCount": 2
+    },
+    {
+      "date": "20261209",
+      "eventName": "apply_start",
+      "eventCount": 1
+    },
+    {
+      "date": "20261209",
+      "eventName": "click",
+      "eventCount": 1
+    },
+    {
+      "date": "20261209",
+      "eventName": "join",
+      "eventCount": 1
     }
   ],
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 7617,
-      "userEngagementDuration": 72701
+      "screenPageViews": 7522,
+      "userEngagementDuration": 70327
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4985,
-      "userEngagementDuration": 38613
+      "screenPageViews": 4911,
+      "userEngagementDuration": 38257
     },
     {
       "pagePath": "/recruit/recruitView.do",
-      "screenPageViews": 2682,
-      "userEngagementDuration": 58657
+      "screenPageViews": 2634,
+      "userEngagementDuration": 56982
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 2227,
-      "userEngagementDuration": 6797
+      "screenPageViews": 2185,
+      "userEngagementDuration": 6749
     },
     {
       "pagePath": "/company/companyList.do",
-      "screenPageViews": 433,
-      "userEngagementDuration": 3722
+      "screenPageViews": 412,
+      "userEngagementDuration": 3535
     },
     {
       "pagePath": "/event/eventView.do",
-      "screenPageViews": 329,
-      "userEngagementDuration": 5838
+      "screenPageViews": 333,
+      "userEngagementDuration": 5768
     },
     {
       "pagePath": "/resume/resumeList.do",
-      "screenPageViews": 319,
-      "userEngagementDuration": 1070
+      "screenPageViews": 322,
+      "userEngagementDuration": 1707
     },
     {
       "pagePath": "/event/eventList.do",
-      "screenPageViews": 312,
-      "userEngagementDuration": 3018
+      "screenPageViews": 317,
+      "userEngagementDuration": 3057
     },
     {
       "pagePath": "/resume/resumeEdit.do",
-      "screenPageViews": 297,
-      "userEngagementDuration": 28369
+      "screenPageViews": 303,
+      "userEngagementDuration": 29607
     },
     {
       "pagePath": "/company/companyViewRecruit.do",
-      "screenPageViews": 264,
-      "userEngagementDuration": 409
+      "screenPageViews": 256,
+      "userEngagementDuration": 374
     },
     {
       "pagePath": "/mypageGen/recruitList.do",
-      "screenPageViews": 221,
-      "userEngagementDuration": 1638
+      "screenPageViews": 227,
+      "userEngagementDuration": 1785
     },
     {
       "pagePath": "/mypageGen/setting.do",
-      "screenPageViews": 150,
-      "userEngagementDuration": 7023
-    },
-    {
-      "pagePath": "/business/recruitList.do",
-      "screenPageViews": 138,
-      "userEngagementDuration": 678
+      "screenPageViews": 149,
+      "userEngagementDuration": 7208
     },
     {
       "pagePath": "/member/loginFail.do",
-      "screenPageViews": 129,
-      "userEngagementDuration": 39
+      "screenPageViews": 137,
+      "userEngagementDuration": 40
     },
     {
-      "pagePath": "/member/loginCor.do",
-      "screenPageViews": 106,
-      "userEngagementDuration": 459
-    },
-    {
-      "pagePath": "/business/talentPoolList.do",
-      "screenPageViews": 105,
-      "userEngagementDuration": 827
+      "pagePath": "/business/recruitList.do",
+      "screenPageViews": 132,
+      "userEngagementDuration": 661
     },
     {
       "pagePath": "/resume/resumeUpdateProcess.do",
-      "screenPageViews": 100,
-      "userEngagementDuration": 64
+      "screenPageViews": 104,
+      "userEngagementDuration": 70
+    },
+    {
+      "pagePath": "/member/loginCor.do",
+      "screenPageViews": 102,
+      "userEngagementDuration": 444
     },
     {
       "pagePath": "/community/communityList.do",
-      "screenPageViews": 98,
-      "userEngagementDuration": 738
+      "screenPageViews": 101,
+      "userEngagementDuration": 733
     },
     {
-      "pagePath": "/company/companyViewInfo.do",
-      "screenPageViews": 93,
-      "userEngagementDuration": 537
+      "pagePath": "/business/talentPoolList.do",
+      "screenPageViews": 97,
+      "userEngagementDuration": 818
     },
     {
       "pagePath": "/resume/resumeWrite.do",
-      "screenPageViews": 89,
-      "userEngagementDuration": 15130
+      "screenPageViews": 91,
+      "userEngagementDuration": 15140
+    },
+    {
+      "pagePath": "/company/companyViewInfo.do",
+      "screenPageViews": 85,
+      "userEngagementDuration": 472
     },
     {
       "pagePath": "/member/joinGen.do",
-      "screenPageViews": 62,
-      "userEngagementDuration": 2544
+      "screenPageViews": 61,
+      "userEngagementDuration": 2561
     },
     {
       "pagePath": "/mypageGen/settingSaveProcess.do",
-      "screenPageViews": 62,
-      "userEngagementDuration": 182
+      "screenPageViews": 61,
+      "userEngagementDuration": 35
     },
     {
       "pagePath": "/member/findId.do",
-      "screenPageViews": 46,
-      "userEngagementDuration": 489
+      "screenPageViews": 38,
+      "userEngagementDuration": 347
     },
     {
       "pagePath": "/recruit/applyResumeProcess.do",
@@ -9353,13 +9359,13 @@
     },
     {
       "pagePath": "/business/recruitWrite.do",
-      "screenPageViews": 25,
-      "userEngagementDuration": 2820
+      "screenPageViews": 24,
+      "userEngagementDuration": 2794
     },
     {
       "pagePath": "/business/companyInfo.do",
-      "screenPageViews": 24,
-      "userEngagementDuration": 438
+      "screenPageViews": 23,
+      "userEngagementDuration": 407
     },
     {
       "pagePath": "/resume/resumeSaveProcess.do",
@@ -9367,19 +9373,14 @@
       "userEngagementDuration": 5
     },
     {
-      "pagePath": "/member/findResult.do",
-      "screenPageViews": 17,
-      "userEngagementDuration": 111
+      "pagePath": "/community/communityView.do",
+      "screenPageViews": 16,
+      "userEngagementDuration": 411
     },
     {
       "pagePath": "/member/joinGenProcess.do",
-      "screenPageViews": 17,
-      "userEngagementDuration": 1
-    },
-    {
-      "pagePath": "/member/resetPwProcess.do",
       "screenPageViews": 16,
-      "userEngagementDuration": 3
+      "userEngagementDuration": 1
     },
     {
       "pagePath": "/business/ticketList.do",
@@ -9387,29 +9388,14 @@
       "userEngagementDuration": 19
     },
     {
-      "pagePath": "/community/communityView.do",
-      "screenPageViews": 14,
-      "userEngagementDuration": 315
-    },
-    {
-      "pagePath": "/business/applyList.do",
-      "screenPageViews": 13,
-      "userEngagementDuration": 236
-    },
-    {
-      "pagePath": "/member/resetPw.do",
-      "screenPageViews": 13,
-      "userEngagementDuration": 152
-    },
-    {
       "pagePath": "/business/recruitRegistProcess.do",
       "screenPageViews": 12,
       "userEngagementDuration": 2
     },
     {
-      "pagePath": "/business/talentPoolDetail.do",
+      "pagePath": "/business/applyList.do",
       "screenPageViews": 11,
-      "userEngagementDuration": 46
+      "userEngagementDuration": 200
     },
     {
       "pagePath": "/mypageGen/bookmarkCompanyList.do",
@@ -9417,19 +9403,9 @@
       "userEngagementDuration": 38
     },
     {
-      "pagePath": "/mypageGen/likeRecruitList.do",
-      "screenPageViews": 11,
-      "userEngagementDuration": 19
-    },
-    {
       "pagePath": "/business/recruitUpdateProcess.do",
       "screenPageViews": 10,
       "userEngagementDuration": 1
-    },
-    {
-      "pagePath": "/company/companyViewEvent.do",
-      "screenPageViews": 10,
-      "userEngagementDuration": 13
     },
     {
       "pagePath": "/etc/terms.do",
@@ -9437,9 +9413,14 @@
       "userEngagementDuration": 1104
     },
     {
-      "pagePath": "/member/findPw.do",
+      "pagePath": "/member/findResult.do",
       "screenPageViews": 9,
-      "userEngagementDuration": 94
+      "userEngagementDuration": 58
+    },
+    {
+      "pagePath": "/mypageGen/membershipInfo.do",
+      "screenPageViews": 9,
+      "userEngagementDuration": 80
     },
     {
       "pagePath": "/business/recruitEdit.do",
@@ -9447,9 +9428,14 @@
       "userEngagementDuration": 345
     },
     {
-      "pagePath": "/mypageGen/membershipInfo.do",
+      "pagePath": "/business/talentPoolDetail.do",
       "screenPageViews": 8,
-      "userEngagementDuration": 53
+      "userEngagementDuration": 31
+    },
+    {
+      "pagePath": "/company/companyViewEvent.do",
+      "screenPageViews": 8,
+      "userEngagementDuration": 12
     },
     {
       "pagePath": "/business/eventList.do",
@@ -9467,26 +9453,42 @@
       "userEngagementDuration": 44
     },
     {
-      "pagePath": "/resume/resumeDeleteProcess.do",
-      "screenPageViews": 7,
-      "userEngagementDuration": 3
-    },
-    {
       "pagePath": "/member/joinCor.do",
       "screenPageViews": 6,
       "userEngagementDuration": 530
     },
     {
+      "pagePath": "/mypageGen/likeRecruitList.do",
+      "screenPageViews": 6,
+      "userEngagementDuration": 9
+    },
+    {
       "pagePath": "/mypageGen/offerList.do",
       "screenPageViews": 6,
       "userEngagementDuration": 28
+    },
+    {
+      "pagePath": "/mypageGen/withdrawProcess.do",
+      "screenPageViews": 6,
+      "userEngagementDuration": 6
+    },
+    {
+      "pagePath": "/resume/resumeDeleteProcess.do",
+      "screenPageViews": 5,
+      "userEngagementDuration": 3
+    },
+    {
+      "pagePath": "/etc/policy.do",
+      "screenPageViews": 4,
+      "userEngagementDuration": 15
+    },
+    {
+      "pagePath": "/member/findPw.do",
+      "screenPageViews": 4,
+      "userEngagementDuration": 56
     }
   ],
   "instagram_referral": [
-    {
-      "date": "20261014",
-      "sessions": 3
-    },
     {
       "date": "20261019",
       "sessions": 1
@@ -9614,6 +9616,10 @@
     {
       "date": "20261208",
       "sessions": 1
+    },
+    {
+      "date": "20261209",
+      "sessions": 2
     }
   ]
 }
