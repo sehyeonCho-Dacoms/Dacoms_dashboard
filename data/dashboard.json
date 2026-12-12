@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T02:25:05",
+  "generatedAt": "2026-12-12T02:16:41",
   "kpis": {
-    "collected": 142,
-    "uploadReady": 27,
+    "collected": 149,
+    "uploadReady": 28,
     "uploadReadyPct": 19,
-    "hotLeads": 0,
-    "pipelineValue": 0,
-    "pipelineValueLabel": "₩0만"
+    "hotLeads": 1,
+    "pipelineValue": 44700,
+    "pipelineValueLabel": "₩4.5억"
   },
   "jobs": [
     {
@@ -230,6 +230,23 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73471"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "2027 미래국가대표 후보선수 전문지도자(코치) 및 의무트레이너 공개채용 공고",
+      "role": "코치/트레이너",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 75,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73498"
     },
     {
       "platform": "대한체육회",
@@ -502,6 +519,23 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=72863"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "2026년 대한골프협회 정규직 공개채용 서류전형 합격자 공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 67,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "골프",
+        "협회"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73506"
     },
     {
       "platform": "대한체육회",
@@ -2423,20 +2457,105 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73479"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "2026년 정규직 사무행정 직원 공개채용 변경 안내",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73503"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한바이애슬론연맹] 2026년 대한바이애슬론연맹 정규직(사무행정) 서류전형 합격자 공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "연맹"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73501"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "(사)대한펜싱협회 사무처 정규직(회계) 직원 채용공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73500"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "(사)대한펜싱협회 전략종목육성사업 전담인력 정규직(회계) 직원 채용공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73499"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한조정협회] 계약직(사원) 서류전형 합격자 공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73494"
     }
   ],
   "leads": [
     {
       "company": "대한체육회",
       "sector": "협회",
-      "open": 142,
-      "growth": "±0",
+      "open": 149,
+      "growth": "+7",
       "senior": 0,
-      "tier": "Warm",
-      "score": 52,
-      "fee": 42600,
+      "tier": "Hot",
+      "score": 65,
+      "fee": 44700,
       "stage": "신규",
-      "signal": "142개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼"
+      "signal": "7건↑ 채용 확대 중(스케일업 신호) · 149개 직무 동시 채용 — 스케일업 정황"
     }
   ],
   "actions": {
@@ -2465,33 +2584,33 @@
     ],
     "demand": [
       {
-        "pr": "P1",
-        "title": "대한체육회 헤드헌팅 접촉",
-        "company": "예상 수수료 ₩42,600만",
-        "why": "142개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼",
-        "cta": "콜드 아웃리치"
+        "pr": "P0",
+        "title": "대한체육회 헤드헌팅 계약 제안",
+        "company": "예상 수수료 ₩44,700만",
+        "why": "7건↑ 채용 확대 중(스케일업 신호) · 149개 직무 동시 채용 — 스케일업 정황",
+        "cta": "제안서 발송"
       }
     ]
   },
   "trends": {
     "role": {
-      "기타": 97,
-      "코치/트레이너": 42,
+      "기타": 103,
+      "코치/트레이너": 43,
       "데이터": 2,
       "운영": 1
     },
     "size": {
-      "공공/협회": 142
+      "공공/협회": 149
     },
     "platform": {
-      "대한체육회": 142
+      "대한체육회": 149
     },
     "sector": {
-      "협회": 142
+      "협회": 149
     },
     "level": {
       "신입~주니어": 0,
-      "미들(3~5년)": 142,
+      "미들(3~5년)": 149,
       "시니어(5년+)": 0
     },
     "weekly": {
@@ -2509,11 +2628,11 @@
         12,
         5,
         7,
-        12,
-        6,
+        13,
+        5,
         6,
         5,
-        7
+        14
       ],
       "uploadReady": [
         3,
@@ -2523,7 +2642,7 @@
         1,
         1,
         3,
-        1
+        2
       ]
     }
   }
