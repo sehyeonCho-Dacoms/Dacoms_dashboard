@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-12T02:16:51.370300+00:00",
-  "source_generated_at": "2026-12-12T02:16:51.307190+00:00",
+  "generated_at": "2026-12-13T00:59:20.238448+00:00",
+  "source_generated_at": "2026-12-13T00:59:20.171986+00:00",
   "window": {
     "current": {
-      "start": "20261205",
-      "end": "20261211"
+      "start": "20261206",
+      "end": "20261212"
     },
     "previous": {
-      "start": "20261128",
-      "end": "20261204"
+      "start": "20261129",
+      "end": "20261205"
     }
   },
   "summary": {
     "sessions": {
-      "current": 468,
-      "previous": 526,
-      "change_pct": -11.0
+      "current": 461,
+      "previous": 539,
+      "change_pct": -14.5
     },
     "totalUsers": {
-      "current": 409,
-      "previous": 459,
-      "change_pct": -10.9
+      "current": 403,
+      "previous": 476,
+      "change_pct": -15.3
     },
     "newUsers": {
-      "current": 280,
-      "previous": 324,
-      "change_pct": -13.6
+      "current": 273,
+      "previous": 341,
+      "change_pct": -19.9
     },
     "screenPageViews": {
-      "current": 2086,
-      "previous": 2734,
-      "change_pct": -23.7
+      "current": 2132,
+      "previous": 2782,
+      "change_pct": -23.4
     },
     "engagementRate": {
-      "current": 0.5122,
-      "previous": 0.531,
-      "change_pct": -3.5
+      "current": 0.5381,
+      "previous": 0.5263,
+      "change_pct": 2.2
     },
     "averageSessionDuration": {
-      "current": 148.8477,
-      "previous": 186.6098,
-      "change_pct": -20.2
+      "current": 145.5732,
+      "previous": 185.5648,
+      "change_pct": -21.6
     }
   },
   "by_channel": [
     {
       "channel": "Direct",
-      "current": 281,
-      "previous": 341,
-      "change_pct": -17.6,
+      "current": 278,
+      "previous": 351,
+      "change_pct": -20.8,
       "share_pct": 60.0
     },
     {
       "channel": "Organic Search",
-      "current": 155,
-      "previous": 151,
-      "change_pct": 2.6,
-      "share_pct": 33.1
-    },
-    {
-      "channel": "AI Assistant",
-      "current": 11,
-      "previous": 10,
-      "change_pct": 10.0,
-      "share_pct": 2.4
+      "current": 152,
+      "previous": 152,
+      "change_pct": 0.0,
+      "share_pct": 32.8
     },
     {
       "channel": "Organic Social",
-      "current": 11,
-      "previous": 15,
-      "change_pct": -26.7,
-      "share_pct": 2.4
+      "current": 13,
+      "previous": 16,
+      "change_pct": -18.8,
+      "share_pct": 2.8
+    },
+    {
+      "channel": "AI Assistant",
+      "current": 10,
+      "previous": 11,
+      "change_pct": -9.1,
+      "share_pct": 2.2
     },
     {
       "channel": "Unassigned",
@@ -96,74 +96,74 @@
   ],
   "weekly_trend": [
     {
-      "week_start": "20261017",
-      "week_end": "20261023",
-      "sessions": 494,
-      "totalUsers": 424,
-      "newUsers": 271,
-      "screenPageViews": 2790
+      "week_start": "20261018",
+      "week_end": "20261024",
+      "sessions": 484,
+      "totalUsers": 416,
+      "newUsers": 261,
+      "screenPageViews": 2680
     },
     {
-      "week_start": "20261024",
-      "week_end": "20261030",
-      "sessions": 497,
-      "totalUsers": 422,
-      "newUsers": 254,
-      "screenPageViews": 2992
+      "week_start": "20261025",
+      "week_end": "20261031",
+      "sessions": 491,
+      "totalUsers": 417,
+      "newUsers": 259,
+      "screenPageViews": 2937
     },
     {
-      "week_start": "20261031",
-      "week_end": "20261106",
-      "sessions": 388,
-      "totalUsers": 345,
-      "newUsers": 220,
-      "screenPageViews": 3067
-    },
-    {
-      "week_start": "20261107",
-      "week_end": "20261113",
-      "sessions": 387,
+      "week_start": "20261101",
+      "week_end": "20261107",
+      "sessions": 381,
       "totalUsers": 338,
       "newUsers": 210,
-      "screenPageViews": 2281
+      "screenPageViews": 3141
     },
     {
-      "week_start": "20261114",
-      "week_end": "20261120",
-      "sessions": 362,
-      "totalUsers": 304,
-      "newUsers": 199,
-      "screenPageViews": 1904
+      "week_start": "20261108",
+      "week_end": "20261114",
+      "sessions": 391,
+      "totalUsers": 341,
+      "newUsers": 215,
+      "screenPageViews": 2220
     },
     {
-      "week_start": "20261121",
-      "week_end": "20261127",
-      "sessions": 606,
-      "totalUsers": 532,
-      "newUsers": 409,
-      "screenPageViews": 2873
+      "week_start": "20261115",
+      "week_end": "20261121",
+      "sessions": 363,
+      "totalUsers": 306,
+      "newUsers": 202,
+      "screenPageViews": 1868
     },
     {
-      "week_start": "20261128",
-      "week_end": "20261204",
-      "sessions": 526,
-      "totalUsers": 459,
-      "newUsers": 324,
-      "screenPageViews": 2734
+      "week_start": "20261122",
+      "week_end": "20261128",
+      "sessions": 614,
+      "totalUsers": 536,
+      "newUsers": 410,
+      "screenPageViews": 2869
     },
     {
-      "week_start": "20261205",
-      "week_end": "20261211",
-      "sessions": 468,
-      "totalUsers": 409,
-      "newUsers": 280,
-      "screenPageViews": 2086
+      "week_start": "20261129",
+      "week_end": "20261205",
+      "sessions": 539,
+      "totalUsers": 476,
+      "newUsers": 341,
+      "screenPageViews": 2782
+    },
+    {
+      "week_start": "20261206",
+      "week_end": "20261212",
+      "sessions": 461,
+      "totalUsers": 403,
+      "newUsers": 273,
+      "screenPageViews": 2132
     }
   ],
   "instagram_referral": {
-    "current": 6,
-    "previous": 7,
-    "change_pct": -14.3,
-    "share_of_sessions_pct": 1.3
+    "current": 5,
+    "previous": 8,
+    "change_pct": -37.5,
+    "share_of_sessions_pct": 1.1
   }
 }
