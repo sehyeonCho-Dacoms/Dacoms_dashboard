@@ -24,6 +24,10 @@ def item(url, title, desc=""):
 Q3 = g2.BY_ID[3]   # 봉직의 연봉 정보 — 근거 필요, 매칭 단어 '봉직의 연봉'
 
 
+def test_trusted_includes_medical_press_seen_in_search():
+    assert g1q.is_trusted("k-health.com") and g1q.is_trusted("newsmp.com")
+
+
 def test_judge_needs_three_outlets_and_one_trusted():
     items = [
         item("https://www.doctorsnews.co.kr/a", "<b>봉직의 연봉</b> 조사"),
@@ -50,12 +54,28 @@ def test_eligible_rules():
     assert g1q.eligible(Q3, row, set(), NOW)
     assert not g1q.eligible(Q3, row, {3}, NOW)                                         # 이미 글 있음
     assert not g1q.eligible(Q3, g1q.BankRow(3, "p", "근거 필요", "세현: 검수 제외"), set(), NOW)
-    recent = g1q.BankRow(3, "p", "근거 필요", "2026-11-01 G1-Q 검수 미달 · 근거 1곳")
+    recent = g1q.BankRow(3, "p", "근거 필요", "2026-11-01 G1-Q 검수 미달 · 검색 v2 · 근거 1곳")
     assert not g1q.eligible(Q3, recent, set(), NOW)                                    # 7일 안 미달
-    old = g1q.BankRow(3, "p", "근거 필요", "2026-10-20 G1-Q 검수 미달 · 근거 1곳")
+    old = g1q.BankRow(3, "p", "근거 필요", "2026-10-20 G1-Q 검수 미달 · 검색 v2 · 근거 1곳")
     assert g1q.eligible(Q3, old, set(), NOW)
+    v1 = g1q.BankRow(3, "p", "근거 필요", "2026-11-01 G1-Q 검수 미달 · 근거 1곳")
+    assert g1q.eligible(Q3, v1, set(), NOW)        # 옛 검색(맥락 없는 단어)의 미달은 막지 않는다 (12/14)
     assert not g1q.eligible(g2.BY_ID[5], None, set(), NOW)                             # 확정값 필요
     assert not g1q.eligible(g2.BY_ID[2], None, set(), NOW)                             # 닥터온 질문
+
+
+def test_search_queries_add_medical_context():
+    sataek = g2.BY_ID[19]     # 의사 · 사택/관사/숙소
+    assert g1q.search_queries(sataek) == ["의사 사택", "의사 관사", "의사 숙소"]
+    hospital = g2.BY_ID[29]   # 병원 · '지방 병원'은 이미 의료 단어가 있음
+    assert g1q.search_queries(hospital)[0] == "지방 병원"
+    admin = g2.BY_ID[11]      # 반의사 · '원무 '처럼 끝 공백이 있는 단어
+    assert g1q.search_queries(admin) == ["원무과", "병원 원무"]
+
+
+def test_failed_memo_line_carries_search_version():
+    v = g1q.judge(Q3, [])
+    assert "검수 미달 · 검색 v2" in v.memo_line("2026-12-14")
 
 
 def test_apply_bank_overrides_ready_and_plan_orders_p1_first():

@@ -6,10 +6,13 @@
   2) 아직 글이 없는 '바로 가능' 질문이 REFILL_AT(5개)보다 적으면, '근거 필요' 질문을 P1→P2→P3 순으로 검수한다.
   3) 검수 = 규칙 + 검색 근거 (Claude API 없음):
        - 네이버 뉴스 검색에 질문의 매칭 단어를 넣고, 매칭 단어가 제목·요약에 실제로 있는 기사만 센다.
+         단어에 의료 단어가 없으면 대상에 맞춰 '의사'·'병원'을 앞에 붙여 검색한다(검색 v2, 12/14).
+         '사택'·'퇴직금'만 넣으면 일반 뉴스가 상위를 다 차지해 전문지가 한 곳도 안 잡혔다(12/10~11 미달).
        - 서로 다른 언론사(도메인) PASS_DOMAINS(3)곳 이상 + 그중 의료 전문지·공공기관 1곳 이상이면 통과.
   4) 통과 → '답 준비도'를 '바로 가능'으로 바꾸고 메모에 근거 출처를 한 줄 남긴다. 슬랙에는 ⏸ 보고
      (사람이 볼 일 · 다음 날 오전까지, D-046·D-047). 이상하면 세현 님이 '근거 필요'로 되돌리고 메모에 '검수 제외'.
-     미달 → 메모에 '미달' 한 줄만 남기고, 7일 동안 다시 보지 않는다.
+     미달 → 메모에 '미달' 한 줄만 남기고, 7일 동안 다시 보지 않는다. 검색 방식이 바뀌면(SEARCH_VERSION)
+     옛 방식의 미달은 기다리지 않고 다시 본다.
 
   자동으로 올리지 않는 것: '확정값 필요'(회사가 정할 값), 닥터온이 들어간 질문, 메모에 '검수 제외'가 있는 질문.
   새 질문은 만들지 않는다(11/5 세현: 있는 질문 올리기만).
@@ -33,6 +36,11 @@ PASS_DOMAINS = 3      # 서로 다른 언론사 수
 RECHECK_DAYS = 7      # 미달 질문을 다시 보는 간격
 MAX_CHECKS = 10       # 한 번에 검수할 질문 수 (API 호출을 아끼려고)
 SKIP_MARK = "검수 제외"
+SEARCH_VERSION = 2    # 12/14 검색어에 의료 맥락을 붙임. 이전 버전의 '미달'은 7일 대기에 넣지 않는다
+# 이미 의료 맥락이 있는 단어 — 이런 단어는 그대로 검색한다
+MEDICAL_ANCHORS = ("의사", "봉직의", "페이닥터", "전공의", "전문의", "공보의", "공중보건의", "의대",
+                   "병원", "의원", "의료", "간호", "원무과")
+CONTEXT_BY_AUDIENCE = {"의사": "의사", "병원": "병원", "반의사": "병원", "공통": "의사"}
 TAG = "G1-Q"
 
 # 의료 전문지·공공기관 — 통과에 1곳 이상 필요 (일반 언론만으로는 통과시키지 않는다)
@@ -41,6 +49,7 @@ TRUSTED = (
     "medipana.com", "medicaltimes.com", "mdtoday.co.kr", "monews.co.kr", "rapportian.com",
     "medifonews.com", "kormedi.com", "hitnews.co.kr", "medicalworldnews.co.kr", "healthinnews.co.kr",
     "nursenews.co.kr", "whosaeng.com", "medisobizanews.com",
+    "k-health.com", "newsmp.com",      # 헬스경향·의약뉴스 (12/14 검색에서 확인)
 )
 PUBLIC_SUFFIX = (".go.kr", ".or.kr")
 
@@ -65,7 +74,8 @@ class Verdict:
         if self.passed:
             return (f"{day} {TAG} 검수 통과 → 바로 가능 · 근거 {len(self.domains)}곳 "
                     f"(전문지·공공 {', '.join(self.trusted)}) · {' '.join(self.urls[:3])}")
-        return f"{day} {TAG} 검수 미달 · 근거 {len(self.domains)}곳 (전문지·공공 {len(self.trusted)}곳)"
+        return (f"{day} {TAG} 검수 미달 · 검색 v{SEARCH_VERSION} · 근거 {len(self.domains)}곳 "
+                f"(전문지·공공 {len(self.trusted)}곳)")
 
 
 # --------------------------------------------------------------------------- #
@@ -106,7 +116,7 @@ def eligible(q: g2.Question, row: BankRow | None, written: set[int], now: dateti
     memo = row.memo if row else ""
     if SKIP_MARK in memo:
         return False
-    for m in re.finditer(rf"(\d{{4}}-\d{{2}}-\d{{2}}) {TAG} 검수 미달", memo):
+    for m in re.finditer(rf"(\d{{4}}-\d{{2}}-\d{{2}}) {TAG} 검수 미달 · 검색 v{SEARCH_VERSION}\b", memo):
         if now.date() - datetime.strptime(m.group(1), "%Y-%m-%d").date() < timedelta(days=RECHECK_DAYS):
             return False
     return True
@@ -168,13 +178,22 @@ def load_bank(headers: dict, db: str) -> dict[int, BankRow]:
         body["start_cursor"] = res["next_cursor"]
 
 
+def search_queries(q: g2.Question) -> list[str]:
+    """검색어 목록(앞 3개). 의료 단어가 없는 매칭 단어에는 대상에 맞는 맥락('의사'·'병원')을 붙인다."""
+    context = CONTEXT_BY_AUDIENCE.get(q.target, "의사")
+    out = []
+    for term in [t.strip() for t in q.terms if t.strip()][:3]:
+        out.append(term if any(a in term for a in MEDICAL_ANCHORS) else f"{context} {term}")
+    return out
+
+
 def search_news(config, q: g2.Question) -> list[dict]:
     from .sources.naver import naver_headers
     from .sources.news import NEWS_ENDPOINTS
 
     url = config.naver_news_endpoint or NEWS_ENDPOINTS[config.naver_api_mode]
     items: list[dict] = []
-    for term in [t.strip() for t in q.terms if t.strip()][:3]:
+    for term in search_queries(q):
         data = _http.get_json(url, params={"query": term, "display": 50, "start": 1, "sort": "sim"},
                               headers=naver_headers(config))
         items.extend(data.get("items") or [])
