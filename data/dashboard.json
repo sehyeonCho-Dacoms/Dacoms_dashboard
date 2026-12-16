@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T06:19:06",
+  "generatedAt": "2026-12-16T04:11:58",
   "kpis": {
-    "collected": 153,
+    "collected": 155,
     "uploadReady": 29,
     "uploadReadyPct": 19,
     "hotLeads": 1,
-    "pipelineValue": 45900,
-    "pipelineValueLabel": "₩4.6억"
+    "pipelineValue": 46500,
+    "pipelineValueLabel": "₩4.7억"
   },
   "jobs": [
     {
@@ -2610,20 +2610,54 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73519"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한탁구협회]  2027년 대한탁구협회 국가대표 지도자 및 전담팀 채용 공고",
+      "role": "기타",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73536"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한철인3종협회]2027년 미래국가대표 전임감독 채용공고",
+      "role": "코치/트레이너",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(대한체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73535"
     }
   ],
   "leads": [
     {
       "company": "대한체육회",
       "sector": "협회",
-      "open": 153,
-      "growth": "+4",
+      "open": 155,
+      "growth": "+2",
       "senior": 0,
       "tier": "Hot",
       "score": 65,
-      "fee": 45900,
+      "fee": 46500,
       "stage": "신규",
-      "signal": "4건↑ 채용 확대 중(스케일업 신호) · 153개 직무 동시 채용 — 스케일업 정황"
+      "signal": "2건↑ 채용 확대 중(스케일업 신호) · 155개 직무 동시 채용 — 스케일업 정황"
     }
   ],
   "actions": {
@@ -2654,31 +2688,31 @@
       {
         "pr": "P0",
         "title": "대한체육회 헤드헌팅 계약 제안",
-        "company": "예상 수수료 ₩45,900만",
-        "why": "4건↑ 채용 확대 중(스케일업 신호) · 153개 직무 동시 채용 — 스케일업 정황",
+        "company": "예상 수수료 ₩46,500만",
+        "why": "2건↑ 채용 확대 중(스케일업 신호) · 155개 직무 동시 채용 — 스케일업 정황",
         "cta": "제안서 발송"
       }
     ]
   },
   "trends": {
     "role": {
-      "기타": 105,
-      "코치/트레이너": 44,
+      "기타": 106,
+      "코치/트레이너": 45,
       "데이터": 3,
       "운영": 1
     },
     "size": {
-      "공공/협회": 153
+      "공공/협회": 155
     },
     "platform": {
-      "대한체육회": 153
+      "대한체육회": 155
     },
     "sector": {
-      "협회": 153
+      "협회": 155
     },
     "level": {
       "신입~주니어": 0,
-      "미들(3~5년)": 153,
+      "미들(3~5년)": 155,
       "시니어(5년+)": 0
     },
     "weekly": {
@@ -2694,20 +2728,20 @@
       ],
       "total": [
         11,
+        9,
         7,
-        7,
-        12,
-        6,
+        11,
+        5,
         5,
         8,
-        11
+        13
       ],
       "uploadReady": [
         3,
-        0,
-        3,
-        3,
         2,
+        2,
+        3,
+        1,
         2,
         2,
         2
