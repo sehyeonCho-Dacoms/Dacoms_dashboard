@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T15:40:20",
+  "generatedAt": "2026-12-18T00:17:58",
   "kpis": {
     "collected": 160,
     "uploadReady": 31,
     "uploadReadyPct": 19,
-    "hotLeads": 1,
-    "pipelineValue": 48000,
-    "pipelineValueLabel": "₩4.8억"
+    "hotLeads": 0,
+    "pipelineValue": 0,
+    "pipelineValueLabel": "₩0만"
   },
   "jobs": [
     {
@@ -2736,13 +2736,13 @@
       "company": "대한체육회",
       "sector": "협회",
       "open": 160,
-      "growth": "+3",
+      "growth": "±0",
       "senior": 0,
-      "tier": "Hot",
-      "score": 65,
+      "tier": "Warm",
+      "score": 52,
       "fee": 48000,
       "stage": "신규",
-      "signal": "3건↑ 채용 확대 중(스케일업 신호) · 160개 직무 동시 채용 — 스케일업 정황"
+      "signal": "160개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼"
     }
   ],
   "actions": {
@@ -2771,11 +2771,11 @@
     ],
     "demand": [
       {
-        "pr": "P0",
-        "title": "대한체육회 헤드헌팅 계약 제안",
+        "pr": "P1",
+        "title": "대한체육회 헤드헌팅 접촉",
         "company": "예상 수수료 ₩48,000만",
-        "why": "3건↑ 채용 확대 중(스케일업 신호) · 160개 직무 동시 채용 — 스케일업 정황",
-        "cta": "제안서 발송"
+        "why": "160개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼",
+        "cta": "콜드 아웃리치"
       }
     ]
   },
@@ -2812,17 +2812,17 @@
         "이번주"
       ],
       "total": [
-        9,
-        8,
-        10,
-        8,
+        5,
+        7,
+        12,
+        6,
         6,
         5,
-        11,
-        14
+        14,
+        11
       ],
       "uploadReady": [
-        3,
+        0,
         2,
         4,
         1,
