@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:10:20.201553+00:00",
+  "generated_at": "2026-12-19T14:54:37.235676+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -505,8 +505,8 @@
       "totalUsers": 47,
       "newUsers": 28,
       "screenPageViews": 248,
-      "engagementRate": 0.4483,
-      "averageSessionDuration": 106.3185
+      "engagementRate": 0.4828,
+      "averageSessionDuration": 150.4114
     }
   ],
   "by_channel": [
@@ -1929,20 +1929,20 @@
     {
       "date": "20261218",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 21,
-      "totalUsers": 16
-    },
-    {
-      "date": "20261218",
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 7,
-      "totalUsers": 7
+      "sessions": 23,
+      "totalUsers": 18
     },
     {
       "date": "20261218",
       "sessionDefaultChannelGroup": "Referral",
       "sessions": 5,
       "totalUsers": 3
+    },
+    {
+      "date": "20261218",
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 2,
+      "totalUsers": 2
     },
     {
       "date": "20261218",
@@ -4488,25 +4488,19 @@
       "date": "20261218",
       "sessionSource": "naver",
       "sessionMedium": "organic",
-      "sessions": 9
+      "sessions": 10
+    },
+    {
+      "date": "20261218",
+      "sessionSource": "m.search.naver.com",
+      "sessionMedium": "referral",
+      "sessions": 7
     },
     {
       "date": "20261218",
       "sessionSource": "google",
       "sessionMedium": "organic",
       "sessions": 6
-    },
-    {
-      "date": "20261218",
-      "sessionSource": "m.search.naver.com",
-      "sessionMedium": "referral",
-      "sessions": 6
-    },
-    {
-      "date": "20261218",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 5
     },
     {
       "date": "20261218",

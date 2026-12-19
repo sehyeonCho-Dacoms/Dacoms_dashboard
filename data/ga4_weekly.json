@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:10:20.273922+00:00",
-  "source_generated_at": "2026-12-19T00:10:20.201553+00:00",
+  "generated_at": "2026-12-19T14:54:37.303615+00:00",
+  "source_generated_at": "2026-12-19T14:54:37.235676+00:00",
   "window": {
     "current": {
       "start": "20261212",
@@ -33,14 +33,14 @@
       "change_pct": -3.8
     },
     "engagementRate": {
-      "current": 0.5111,
+      "current": 0.516,
       "previous": 0.5189,
-      "change_pct": -1.5
+      "change_pct": -0.6
     },
     "averageSessionDuration": {
-      "current": 118.9308,
+      "current": 125.2298,
       "previous": 150.1897,
-      "change_pct": -20.8
+      "change_pct": -16.6
     }
   },
   "by_channel": [
@@ -49,14 +49,14 @@
       "current": 254,
       "previous": 283,
       "change_pct": -10.2,
-      "share_pct": 60.0
+      "share_pct": 60.5
     },
     {
       "channel": "Organic Search",
-      "current": 117,
+      "current": 119,
       "previous": 156,
-      "change_pct": -25.0,
-      "share_pct": 27.7
+      "change_pct": -23.7,
+      "share_pct": 28.3
     },
     {
       "channel": "Organic Social",
@@ -67,10 +67,10 @@
     },
     {
       "channel": "Unassigned",
-      "current": 16,
+      "current": 11,
       "previous": 5,
-      "change_pct": 220.0,
-      "share_pct": 3.8
+      "change_pct": 120.0,
+      "share_pct": 2.6
     },
     {
       "channel": "AI Assistant",

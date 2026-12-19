@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:10:20.295853+00:00",
-  "source_generated_at": "2026-12-19T00:10:20.201553+00:00",
+  "generated_at": "2026-12-19T14:54:37.327791+00:00",
+  "source_generated_at": "2026-12-19T14:54:37.235676+00:00",
   "yesterday": {
     "date": "20261218",
     "sessions": 58,
     "totalUsers": 47,
     "newUsers": 28,
-    "engagementRate": 0.4483,
-    "averageSessionDuration": 106.3,
+    "engagementRate": 0.4828,
+    "averageSessionDuration": 150.4,
     "sessions_prev_day": 85,
     "sessions_dod_pct": -31.8
   },
@@ -33,14 +33,14 @@
       "change_pct": -3.8
     },
     "engagementRate": {
-      "current": 0.5111,
+      "current": 0.516,
       "previous": 0.5189,
-      "change_pct": -1.5
+      "change_pct": -0.6
     },
     "averageSessionDuration": {
-      "current": 118.9308,
+      "current": 125.2298,
       "previous": 150.1897,
-      "change_pct": -20.8
+      "change_pct": -16.6
     }
   },
   "window": {
@@ -60,14 +60,14 @@
       "current": 254,
       "previous": 283,
       "change_pct": -10.2,
-      "share_pct": 60.0
+      "share_pct": 60.5
     },
     {
       "channel": "Organic Search",
-      "current": 117,
+      "current": 119,
       "previous": 156,
-      "change_pct": -25.0,
-      "share_pct": 27.7
+      "change_pct": -23.7,
+      "share_pct": 28.3
     },
     {
       "channel": "Organic Social",
@@ -78,10 +78,10 @@
     },
     {
       "channel": "Unassigned",
-      "current": 16,
+      "current": 11,
       "previous": 5,
-      "change_pct": 220.0,
-      "share_pct": 3.8
+      "change_pct": 120.0,
+      "share_pct": 2.6
     },
     {
       "channel": "AI Assistant",
