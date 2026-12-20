@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T23:46:40.8970779Z",
+  "generatedAt": "2026-12-20T15:07:55.1713446Z",
   "account": {
     "username": "drafton.co.kr",
     "id": "28961157813485354",
     "accountType": "BUSINESS",
     "mediaCount": 859,
-    "followersCount": 11673
+    "followersCount": 11668
   },
   "media": [
     {
@@ -15,10 +15,10 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DhAXqOYEt04/",
       "timestamp": "2026-12-16T10:17:27+00:00",
-      "views": 50912,
-      "reach": 23590,
-      "saved": 114,
-      "shares": 559
+      "views": 51610,
+      "reach": 23995,
+      "saved": 117,
+      "shares": 569
     },
     {
       "id": "18095978663240798",
@@ -27,9 +27,9 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DhAW8nDyTpB/",
       "timestamp": "2026-12-16T10:11:15+00:00",
-      "views": 20622,
-      "reach": 8936,
-      "saved": 44,
+      "views": 21022,
+      "reach": 9096,
+      "saved": 45,
       "shares": 95
     },
     {
@@ -39,8 +39,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DgzZP0sS_HM/",
       "timestamp": "2026-12-11T09:21:14+00:00",
-      "views": 8303,
-      "reach": 3827,
+      "views": 8446,
+      "reach": 3873,
       "saved": 3,
       "shares": 13
     },
@@ -51,8 +51,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/Dgw3ItmSsJm/",
       "timestamp": "2026-12-10T09:44:41+00:00",
-      "views": 12660,
-      "reach": 5962,
+      "views": 12762,
+      "reach": 6009,
       "saved": 8,
       "shares": 46
     },
@@ -63,7 +63,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghleSlhvSk/",
       "timestamp": "2026-12-04T11:21:45+00:00",
-      "views": 8690,
+      "views": 8695,
       "reach": 4003,
       "saved": 4,
       "shares": 6
@@ -77,10 +77,10 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DhAXqOYEt04/",
       "timestamp": "2026-12-16T10:17:27+00:00",
-      "views": 50912,
-      "reach": 23590,
-      "saved": 114,
-      "shares": 559
+      "views": 51610,
+      "reach": 23995,
+      "saved": 117,
+      "shares": 569
     },
     {
       "id": "18095978663240798",
@@ -89,9 +89,9 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DhAW8nDyTpB/",
       "timestamp": "2026-12-16T10:11:15+00:00",
-      "views": 20622,
-      "reach": 8936,
-      "saved": 44,
+      "views": 21022,
+      "reach": 9096,
+      "saved": 45,
       "shares": 95
     },
     {
@@ -101,8 +101,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DgzZP0sS_HM/",
       "timestamp": "2026-12-11T09:21:14+00:00",
-      "views": 8303,
-      "reach": 3827,
+      "views": 8446,
+      "reach": 3873,
       "saved": 3,
       "shares": 13
     },
@@ -113,8 +113,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/Dgw3ItmSsJm/",
       "timestamp": "2026-12-10T09:44:41+00:00",
-      "views": 12660,
-      "reach": 5962,
+      "views": 12762,
+      "reach": 6009,
       "saved": 8,
       "shares": 46
     },
@@ -125,7 +125,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghleSlhvSk/",
       "timestamp": "2026-12-04T11:21:45+00:00",
-      "views": 8690,
+      "views": 8695,
       "reach": 4003,
       "saved": 4,
       "shares": 6
@@ -137,7 +137,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DghJyavhpdx/",
       "timestamp": "2026-12-04T07:19:49+00:00",
-      "views": 10204,
+      "views": 10212,
       "reach": 4607,
       "saved": 3,
       "shares": 1
@@ -149,7 +149,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfmHO90D6Xr/",
       "timestamp": "2026-11-11T09:02:16+00:00",
-      "views": 23797,
+      "views": 23806,
       "reach": 10271,
       "saved": 37,
       "shares": 42
@@ -161,8 +161,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfWtnA1jwkp/",
       "timestamp": "2026-11-05T09:29:45+00:00",
-      "views": 16996,
-      "reach": 5987,
+      "views": 17003,
+      "reach": 6002,
       "saved": 62,
       "shares": 30
     },
@@ -173,8 +173,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfUARt1jyvh/",
       "timestamp": "2026-11-04T08:15:09+00:00",
-      "views": 14419,
-      "reach": 5339,
+      "views": 14423,
+      "reach": 5351,
       "saved": 35,
       "shares": 13
     },
@@ -185,8 +185,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfRmucqjwKM/",
       "timestamp": "2026-11-03T09:53:24+00:00",
-      "views": 16411,
-      "reach": 5895,
+      "views": 16419,
+      "reach": 5903,
       "saved": 64,
       "shares": 27
     },
@@ -197,7 +197,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfEsKQ5Dytp/",
       "timestamp": "2026-10-29T09:30:45+00:00",
-      "views": 18897,
+      "views": 18898,
       "reach": 6591,
       "saved": 9,
       "shares": 26
@@ -209,7 +209,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DfEr_CzD0w_/",
       "timestamp": "2026-10-29T09:29:13+00:00",
-      "views": 23481,
+      "views": 23483,
       "reach": 8592,
       "saved": 45,
       "shares": 20
@@ -221,7 +221,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/De_kDm-j6zn/",
       "timestamp": "2026-10-27T09:43:44+00:00",
-      "views": 10992,
+      "views": 10993,
       "reach": 3117,
       "saved": 35,
       "shares": 13
@@ -233,7 +233,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/De9BhFij1NM/",
       "timestamp": "2026-10-26T10:03:27+00:00",
-      "views": 18224,
+      "views": 18225,
       "reach": 6574,
       "saved": 9,
       "shares": 14
@@ -245,7 +245,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/De1F2-rj0dY/",
       "timestamp": "2026-10-23T08:07:28+00:00",
-      "views": 23375,
+      "views": 23376,
       "reach": 8943,
       "saved": 58,
       "shares": 24
@@ -257,7 +257,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DewZMPAj72Z/",
       "timestamp": "2026-10-21T12:20:01+00:00",
-      "views": 12358,
+      "views": 12359,
       "reach": 3815,
       "saved": 4,
       "shares": 0
@@ -281,7 +281,7 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DejIh8BDwXM/",
       "timestamp": "2026-10-16T08:44:29+00:00",
-      "views": 124156,
+      "views": 124157,
       "reach": 66810,
       "saved": 270,
       "shares": 296
@@ -305,8 +305,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DeeB1GDv0Uo/",
       "timestamp": "2026-10-14T12:30:04+00:00",
-      "views": 10308,
-      "reach": 4880,
+      "views": 10309,
+      "reach": 4891,
       "saved": 7,
       "shares": 9
     },
@@ -317,8 +317,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DeeXo8hj-C1/",
       "timestamp": "2026-10-14T12:20:01+00:00",
-      "views": 20087,
-      "reach": 7379,
+      "views": 20089,
+      "reach": 7383,
       "saved": 10,
       "shares": 19
     },
@@ -329,8 +329,8 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DeeAfHPD-kO/",
       "timestamp": "2026-10-14T08:57:59+00:00",
-      "views": 36002,
-      "reach": 17970,
+      "views": 36005,
+      "reach": 17997,
       "saved": 347,
       "shares": 180
     },
@@ -341,9 +341,9 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DebnGscDxIo/",
       "timestamp": "2026-10-13T10:37:43+00:00",
-      "views": 35666,
+      "views": 35668,
       "reach": 16439,
-      "saved": 306,
+      "saved": 307,
       "shares": 159
     },
     {
@@ -353,10 +353,10 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DeY-9NPD9-M/",
       "timestamp": "2026-10-12T10:08:25+00:00",
-      "views": 26489,
+      "views": 26493,
       "reach": 10789,
-      "saved": 542,
-      "shares": 223
+      "saved": 544,
+      "shares": 224
     },
     {
       "id": "17892394158615519",
@@ -365,28 +365,24 @@
       "mediaProductType": "FEED",
       "permalink": "https://www.instagram.com/p/DeOi5Kbj9k1/",
       "timestamp": "2026-10-08T08:50:47+00:00",
-      "views": 25227,
+      "views": 25229,
       "reach": 8849,
       "saved": 225,
       "shares": 92
     }
   ],
   "brief": {
-    "date": "2026-12-19",
-    "followers": 11673,
-    "followersDelta": -2,
-    "summary": "팔로워 11673명 (▼ 전일 대비 2 명 감소). 최근 5개 게시물 평균 조회수 20237회, 도달 합계 46318회, 저장+공유 합계 892회. 최고 성과: '⠀ [(주)두산베어스] 두산베어스 프로야구단 데이터 엔지니어 신입/경력 …' (조회수 50912회)",
+    "date": "2026-12-20",
+    "followers": 11668,
+    "followersDelta": -5,
+    "summary": "팔로워 11668명 (▼ 전일 대비 5 명 감소). 최근 5개 게시물 평균 조회수 20507회, 도달 합계 46976회, 저장+공유 합계 906회. 최고 성과: '⠀ [(주)두산베어스] 두산베어스 프로야구단 데이터 엔지니어 신입/경력 …' (조회수 51610회)",
     "topPost": {
       "caption": "⠀ [(주)두산베어스] 두산베어스 프로야구단 데이터 엔지니어 신입/경력 …",
-      "views": 50912,
+      "views": 51610,
       "permalink": "https://www.instagram.com/p/DhAXqOYEt04/"
     }
   },
   "followerHistory": [
-    {
-      "date": "2026-10-19",
-      "followers": 11691
-    },
     {
       "date": "2026-10-20",
       "followers": 11708
@@ -622,20 +618,15 @@
     {
       "date": "2026-12-19",
       "followers": 11673
+    },
+    {
+      "date": "2026-12-20",
+      "followers": 11668
     }
   ],
   "surging": null,
   "engagedDemographics": {},
   "analysisHistory": [
-    {
-      "date": "2026-10-19",
-      "followers": 11691,
-      "viewsAvg": 54251.0,
-      "reachSum": 135944.0,
-      "engagementSum": 2769.0,
-      "topCategory": "마케팅",
-      "surgingCount": 1
-    },
     {
       "date": "2026-10-20",
       "followers": 11708,
@@ -1164,6 +1155,15 @@
       "viewsAvg": 20237.0,
       "reachSum": 46318.0,
       "engagementSum": 892.0,
+      "topCategory": "마케팅",
+      "surgingCount": 0
+    },
+    {
+      "date": "2026-12-20",
+      "followers": 11668,
+      "viewsAvg": 20507.0,
+      "reachSum": 46976.0,
+      "engagementSum": 906.0,
       "topCategory": "마케팅",
       "surgingCount": 0
     }
