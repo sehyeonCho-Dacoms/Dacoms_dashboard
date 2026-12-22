@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:43:39.870257+00:00",
+  "generated_at": "2026-12-22T02:35:31.471040+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -503,10 +503,10 @@
       "date": "20261221",
       "sessions": 74,
       "totalUsers": 63,
-      "newUsers": 50,
+      "newUsers": 49,
       "screenPageViews": 413,
-      "engagementRate": 0.5811,
-      "averageSessionDuration": 87.1478
+      "engagementRate": 0.6081,
+      "averageSessionDuration": 99.5705
     }
   ],
   "by_channel": [
@@ -1929,8 +1929,8 @@
     {
       "date": "20261221",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 50,
-      "totalUsers": 40
+      "sessions": 52,
+      "totalUsers": 42
     },
     {
       "date": "20261221",
@@ -1941,8 +1941,8 @@
     {
       "date": "20261221",
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 10,
-      "totalUsers": 10
+      "sessions": 4,
+      "totalUsers": 4
     }
   ],
   "by_source": [
@@ -4464,13 +4464,7 @@
       "date": "20261221",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 50
-    },
-    {
-      "date": "20261221",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 8
+      "sessions": 52
     },
     {
       "date": "20261221",
@@ -4489,6 +4483,12 @@
       "sessionSource": "google",
       "sessionMedium": "organic",
       "sessions": 5
+    },
+    {
+      "date": "20261221",
+      "sessionSource": "(not set)",
+      "sessionMedium": "(not set)",
+      "sessions": 2
     },
     {
       "date": "20261221",

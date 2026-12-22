@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T18:43:39.963487+00:00",
-  "source_generated_at": "2026-12-21T18:43:39.870257+00:00",
+  "generated_at": "2026-12-22T02:35:31.567436+00:00",
+  "source_generated_at": "2026-12-22T02:35:31.471040+00:00",
   "yesterday": {
     "date": "20261221",
     "sessions": 74,
     "totalUsers": 63,
-    "newUsers": 50,
-    "engagementRate": 0.5811,
-    "averageSessionDuration": 87.1,
+    "newUsers": 49,
+    "engagementRate": 0.6081,
+    "averageSessionDuration": 99.6,
     "sessions_prev_day": 47,
     "sessions_dod_pct": 57.4
   },
@@ -23,9 +23,9 @@
       "change_pct": 3.6
     },
     "newUsers": {
-      "current": 281,
+      "current": 280,
       "previous": 244,
-      "change_pct": 15.2
+      "change_pct": 14.8
     },
     "screenPageViews": {
       "current": 1973,
@@ -33,14 +33,14 @@
       "change_pct": -14.8
     },
     "engagementRate": {
-      "current": 0.5451,
+      "current": 0.5489,
       "previous": 0.5614,
-      "change_pct": -2.9
+      "change_pct": -2.2
     },
     "averageSessionDuration": {
-      "current": 138.3867,
+      "current": 140.1614,
       "previous": 162.0424,
-      "change_pct": -14.6
+      "change_pct": -13.5
     }
   },
   "window": {
@@ -57,31 +57,31 @@
   "channels": [
     {
       "channel": "Direct",
-      "current": 252,
+      "current": 254,
       "previous": 268,
-      "change_pct": -6.0,
-      "share_pct": 57.1
+      "change_pct": -5.2,
+      "share_pct": 58.1
     },
     {
       "channel": "Organic Search",
       "current": 134,
       "previous": 132,
       "change_pct": 1.5,
-      "share_pct": 30.4
-    },
-    {
-      "channel": "Unassigned",
-      "current": 20,
-      "previous": 5,
-      "change_pct": 300.0,
-      "share_pct": 4.5
+      "share_pct": 30.7
     },
     {
       "channel": "Organic Social",
       "current": 16,
       "previous": 12,
       "change_pct": 33.3,
-      "share_pct": 3.6
+      "share_pct": 3.7
+    },
+    {
+      "channel": "Unassigned",
+      "current": 14,
+      "previous": 5,
+      "change_pct": 180.0,
+      "share_pct": 3.2
     },
     {
       "channel": "AI Assistant",
@@ -95,7 +95,7 @@
       "current": 9,
       "previous": 0,
       "change_pct": null,
-      "share_pct": 2.0
+      "share_pct": 2.1
     }
   ],
   "instagram_referral": {
@@ -166,7 +166,7 @@
       "week_end": "20261221",
       "sessions": 437,
       "totalUsers": 376,
-      "newUsers": 281,
+      "newUsers": 280,
       "screenPageViews": 1973
     }
   ],
