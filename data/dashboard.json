@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T02:35:23",
+  "generatedAt": "2026-12-22T16:32:30",
   "kpis": {
-    "collected": 161,
+    "collected": 162,
     "uploadReady": 31,
     "uploadReadyPct": 19,
     "hotLeads": 0,
@@ -2746,20 +2746,37 @@
       ],
       "status": "신규",
       "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73564"
+    },
+    {
+      "platform": "대한체육회",
+      "company": "대한체육회",
+      "title": "[대한세팍타크로협회] 세팍타크로 국가대표 전담팀 [체력트레이너] 공개채용",
+      "role": "코치/트레이너",
+      "level": "",
+      "size": "공공/협회",
+      "sector": "협회",
+      "fit": 65,
+      "reasons": [
+        "스포츠 기업(체육회)",
+        "협회",
+        "체육"
+      ],
+      "status": "신규",
+      "url": "https://sports.or.kr/sports/bbs/BMSR00024/view.do?menuNo=200027&bbsId=BMSR00024&nttId=73567"
     }
   ],
   "leads": [
     {
       "company": "대한체육회",
       "sector": "협회",
-      "open": 161,
+      "open": 162,
       "growth": "+1",
       "senior": 0,
       "tier": "Warm",
       "score": 59,
-      "fee": 48300,
+      "fee": 48600,
       "stage": "신규",
-      "signal": "161개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼"
+      "signal": "162개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼"
     }
   ],
   "actions": {
@@ -2790,8 +2807,8 @@
       {
         "pr": "P1",
         "title": "대한체육회 헤드헌팅 접촉",
-        "company": "예상 수수료 ₩48,300만",
-        "why": "161개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼",
+        "company": "예상 수수료 ₩48,600만",
+        "why": "162개 직무 동시 채용 — 스케일업 정황 · HH 저경쟁 · 선점 가치 큼",
         "cta": "콜드 아웃리치"
       }
     ]
@@ -2799,22 +2816,22 @@
   "trends": {
     "role": {
       "기타": 109,
-      "코치/트레이너": 47,
+      "코치/트레이너": 48,
       "데이터": 3,
       "운영": 2
     },
     "size": {
-      "공공/협회": 161
+      "공공/협회": 162
     },
     "platform": {
-      "대한체육회": 161
+      "대한체육회": 162
     },
     "sector": {
-      "협회": 161
+      "협회": 162
     },
     "level": {
       "신입~주니어": 0,
-      "미들(3~5년)": 161,
+      "미들(3~5년)": 162,
       "시니어(5년+)": 0
     },
     "weekly": {
@@ -2836,7 +2853,7 @@
         5,
         8,
         11,
-        8
+        9
       ],
       "uploadReady": [
         0,
