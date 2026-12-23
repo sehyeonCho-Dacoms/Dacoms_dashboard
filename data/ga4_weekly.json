@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T16:32:39.161894+00:00",
-  "source_generated_at": "2026-12-22T16:32:39.086206+00:00",
+  "generated_at": "2026-12-23T01:08:28.342903+00:00",
+  "source_generated_at": "2026-12-23T01:08:28.279714+00:00",
   "window": {
     "current": {
       "start": "20261216",
@@ -13,57 +13,57 @@
   },
   "summary": {
     "sessions": {
-      "current": 532,
+      "current": 541,
       "previous": 371,
-      "change_pct": 43.4
+      "change_pct": 45.8
     },
     "totalUsers": {
-      "current": 466,
+      "current": 471,
       "previous": 312,
-      "change_pct": 49.4
+      "change_pct": 51.0
     },
     "newUsers": {
-      "current": 348,
+      "current": 354,
       "previous": 215,
-      "change_pct": 61.9
+      "change_pct": 64.7
     },
     "screenPageViews": {
-      "current": 2429,
+      "current": 2469,
       "previous": 2024,
-      "change_pct": 20.0
+      "change_pct": 22.0
     },
     "engagementRate": {
-      "current": 0.594,
+      "current": 0.5939,
       "previous": 0.5333,
       "change_pct": 11.4
     },
     "averageSessionDuration": {
-      "current": 153.9668,
+      "current": 153.2242,
       "previous": 149.2546,
-      "change_pct": 3.2
+      "change_pct": 2.7
     }
   },
   "by_channel": [
     {
       "channel": "Direct",
-      "current": 332,
+      "current": 341,
       "previous": 231,
-      "change_pct": 43.7,
-      "share_pct": 61.3
+      "change_pct": 47.6,
+      "share_pct": 61.9
     },
     {
       "channel": "Organic Search",
       "current": 147,
       "previous": 118,
       "change_pct": 24.6,
-      "share_pct": 27.1
+      "share_pct": 26.7
     },
     {
       "channel": "Unassigned",
       "current": 27,
       "previous": 4,
       "change_pct": 575.0,
-      "share_pct": 5.0
+      "share_pct": 4.9
     },
     {
       "channel": "Organic Social",
@@ -147,10 +147,10 @@
     {
       "week_start": "20261216",
       "week_end": "20261222",
-      "sessions": 532,
-      "totalUsers": 466,
-      "newUsers": 348,
-      "screenPageViews": 2429
+      "sessions": 541,
+      "totalUsers": 471,
+      "newUsers": 354,
+      "screenPageViews": 2469
     }
   ],
   "instagram_referral": {
