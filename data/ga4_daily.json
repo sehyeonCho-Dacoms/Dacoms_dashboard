@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:22:54.475601+00:00",
+  "generated_at": "2026-12-24T01:14:42.705998+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261223",
-      "sessions": 66,
-      "totalUsers": 60,
-      "newUsers": 30,
-      "screenPageViews": 402,
-      "engagementRate": 0.6364,
-      "averageSessionDuration": 130.2736
+      "sessions": 71,
+      "totalUsers": 63,
+      "newUsers": 32,
+      "screenPageViews": 423,
+      "engagementRate": 0.6056,
+      "averageSessionDuration": 124.5897
     }
   ],
   "by_channel": [
@@ -1905,20 +1905,20 @@
     {
       "date": "20261223",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 39,
-      "totalUsers": 35
+      "sessions": 42,
+      "totalUsers": 37
     },
     {
       "date": "20261223",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 21,
-      "totalUsers": 20
+      "sessions": 23,
+      "totalUsers": 21
     },
     {
       "date": "20261223",
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 6,
-      "totalUsers": 6
+      "sessions": 7,
+      "totalUsers": 7
     },
     {
       "date": "20261223",
@@ -4428,25 +4428,25 @@
       "date": "20261223",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 39
+      "sessions": 42
     },
     {
       "date": "20261223",
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": 10
+      "sessions": 11
     },
     {
       "date": "20261223",
       "sessionSource": "(not set)",
       "sessionMedium": "(not set)",
-      "sessions": 6
+      "sessions": 7
     },
     {
       "date": "20261223",
       "sessionSource": "naver",
       "sessionMedium": "organic",
-      "sessions": 6
+      "sessions": 7
     },
     {
       "date": "20261223",
@@ -5187,12 +5187,12 @@
     {
       "date": "20261223",
       "deviceCategory": "desktop",
-      "sessions": 45
+      "sessions": 48
     },
     {
       "date": "20261223",
       "deviceCategory": "mobile",
-      "sessions": 21
+      "sessions": 23
     }
   ],
   "events": [
@@ -9169,27 +9169,27 @@
     {
       "date": "20261223",
       "eventName": "page_view",
-      "eventCount": 402
+      "eventCount": 423
     },
     {
       "date": "20261223",
       "eventName": "user_engagement",
-      "eventCount": 375
+      "eventCount": 395
     },
     {
       "date": "20261223",
       "eventName": "scroll",
-      "eventCount": 196
+      "eventCount": 201
     },
     {
       "date": "20261223",
       "eventName": "recruit_list_view",
-      "eventCount": 142
+      "eventCount": 158
     },
     {
       "date": "20261223",
       "eventName": "session_start",
-      "eventCount": 64
+      "eventCount": 69
     },
     {
       "date": "20261223",
@@ -9209,7 +9209,7 @@
     {
       "date": "20261223",
       "eventName": "first_visit",
-      "eventCount": 30
+      "eventCount": 32
     },
     {
       "date": "20261223",
@@ -9260,23 +9260,23 @@
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 6834,
-      "userEngagementDuration": 61283
+      "screenPageViews": 6850,
+      "userEngagementDuration": 61435
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4749,
-      "userEngagementDuration": 36410
+      "screenPageViews": 4753,
+      "userEngagementDuration": 36421
     },
     {
       "pagePath": "/recruit/recruitView.do",
       "screenPageViews": 2435,
-      "userEngagementDuration": 52961
+      "userEngagementDuration": 53009
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 2104,
-      "userEngagementDuration": 6239
+      "screenPageViews": 2105,
+      "userEngagementDuration": 6240
     },
     {
       "pagePath": "/company/companyList.do",
