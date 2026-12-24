@@ -1,194 +1,194 @@
 {
-  "generated_at": "2026-12-24T01:14:42.804219+00:00",
-  "source_generated_at": "2026-12-24T01:14:42.705998+00:00",
+  "generated_at": "2026-12-24T16:12:37.993106+00:00",
+  "source_generated_at": "2026-12-24T16:12:37.884444+00:00",
   "yesterday": {
-    "date": "20261223",
-    "sessions": 71,
-    "totalUsers": 63,
-    "newUsers": 32,
-    "engagementRate": 0.6056,
-    "averageSessionDuration": 124.6,
-    "sessions_prev_day": 115,
-    "sessions_dod_pct": -38.3
+    "date": "20261224",
+    "sessions": 54,
+    "totalUsers": 45,
+    "newUsers": 31,
+    "engagementRate": 0.537,
+    "averageSessionDuration": 94.7,
+    "sessions_prev_day": 71,
+    "sessions_dod_pct": -23.9
   },
   "week": {
     "sessions": {
-      "current": 501,
-      "previous": 394,
-      "change_pct": 27.2
+      "current": 470,
+      "previous": 426,
+      "change_pct": 10.3
     },
     "totalUsers": {
-      "current": 436,
-      "previous": 336,
-      "change_pct": 29.8
+      "current": 409,
+      "previous": 366,
+      "change_pct": 11.7
     },
     "newUsers": {
-      "current": 312,
-      "previous": 235,
-      "change_pct": 32.8
+      "current": 290,
+      "previous": 264,
+      "change_pct": 9.8
     },
     "screenPageViews": {
-      "current": 2396,
-      "previous": 2105,
-      "change_pct": 13.8
+      "current": 2340,
+      "previous": 2223,
+      "change_pct": 5.3
     },
     "engagementRate": {
-      "current": 0.6017,
-      "previous": 0.5342,
-      "change_pct": 12.6
+      "current": 0.6035,
+      "previous": 0.5296,
+      "change_pct": 14.0
     },
     "averageSessionDuration": {
-      "current": 157.3119,
-      "previous": 156.3138,
-      "change_pct": 0.6
+      "current": 158.6134,
+      "previous": 145.4105,
+      "change_pct": 9.1
     }
   },
   "window": {
     "current": {
-      "start": "20261217",
-      "end": "20261223"
+      "start": "20261218",
+      "end": "20261224"
     },
     "previous": {
-      "start": "20261210",
-      "end": "20261216"
+      "start": "20261211",
+      "end": "20261217"
     }
   },
   "baseline_comparison": null,
   "channels": [
     {
       "channel": "Direct",
-      "current": 322,
-      "previous": 251,
-      "change_pct": 28.3,
-      "share_pct": 63.6
+      "current": 312,
+      "previous": 265,
+      "change_pct": 17.7,
+      "share_pct": 65.5
     },
     {
       "channel": "Organic Search",
-      "current": 139,
-      "previous": 111,
-      "change_pct": 25.2,
-      "share_pct": 27.5
+      "current": 125,
+      "previous": 119,
+      "change_pct": 5.0,
+      "share_pct": 26.3
     },
     {
       "channel": "Unassigned",
-      "current": 18,
-      "previous": 7,
-      "change_pct": 157.1,
-      "share_pct": 3.6
-    },
-    {
-      "channel": "Referral",
-      "current": 11,
-      "previous": 1,
-      "change_pct": 1000.0,
-      "share_pct": 2.2
+      "current": 14,
+      "previous": 10,
+      "change_pct": 40.0,
+      "share_pct": 2.9
     },
     {
       "channel": "AI Assistant",
+      "current": 13,
+      "previous": 9,
+      "change_pct": 44.4,
+      "share_pct": 2.7
+    },
+    {
+      "channel": "Referral",
       "current": 10,
-      "previous": 7,
-      "change_pct": 42.9,
-      "share_pct": 2.0
+      "previous": 3,
+      "change_pct": 233.3,
+      "share_pct": 2.1
     },
     {
       "channel": "Organic Social",
-      "current": 6,
-      "previous": 17,
-      "change_pct": -64.7,
-      "share_pct": 1.2
+      "current": 2,
+      "previous": 20,
+      "change_pct": -90.0,
+      "share_pct": 0.4
     }
   ],
   "instagram_referral": {
-    "current": 6,
-    "previous": 6,
-    "change_pct": 0.0,
-    "share_of_sessions_pct": 1.2
+    "current": 2,
+    "previous": 10,
+    "change_pct": -80.0,
+    "share_of_sessions_pct": 0.4
   },
   "weekly_trend": [
     {
-      "week_start": "20261029",
-      "week_end": "20261104",
-      "sessions": 422,
-      "totalUsers": 378,
-      "newUsers": 248,
-      "screenPageViews": 3261
+      "week_start": "20261030",
+      "week_end": "20261105",
+      "sessions": 394,
+      "totalUsers": 352,
+      "newUsers": 234,
+      "screenPageViews": 3089
     },
     {
-      "week_start": "20261105",
-      "week_end": "20261111",
-      "sessions": 375,
-      "totalUsers": 333,
-      "newUsers": 199,
+      "week_start": "20261106",
+      "week_end": "20261112",
+      "sessions": 390,
+      "totalUsers": 340,
+      "newUsers": 203,
+      "screenPageViews": 2360
+    },
+    {
+      "week_start": "20261113",
+      "week_end": "20261119",
+      "sessions": 353,
+      "totalUsers": 305,
+      "newUsers": 193,
+      "screenPageViews": 1755
+    },
+    {
+      "week_start": "20261120",
+      "week_end": "20261126",
+      "sessions": 544,
+      "totalUsers": 469,
+      "newUsers": 357,
+      "screenPageViews": 2884
+    },
+    {
+      "week_start": "20261127",
+      "week_end": "20261203",
+      "sessions": 567,
+      "totalUsers": 498,
+      "newUsers": 365,
+      "screenPageViews": 2560
+    },
+    {
+      "week_start": "20261204",
+      "week_end": "20261210",
+      "sessions": 485,
+      "totalUsers": 427,
+      "newUsers": 288,
       "screenPageViews": 2234
     },
     {
-      "week_start": "20261112",
-      "week_end": "20261118",
-      "sessions": 362,
-      "totalUsers": 310,
-      "newUsers": 196,
-      "screenPageViews": 1925
+      "week_start": "20261211",
+      "week_end": "20261217",
+      "sessions": 426,
+      "totalUsers": 366,
+      "newUsers": 264,
+      "screenPageViews": 2223
     },
     {
-      "week_start": "20261119",
-      "week_end": "20261125",
-      "sessions": 471,
-      "totalUsers": 398,
-      "newUsers": 283,
-      "screenPageViews": 2730
-    },
-    {
-      "week_start": "20261126",
-      "week_end": "20261202",
-      "sessions": 606,
-      "totalUsers": 534,
-      "newUsers": 414,
-      "screenPageViews": 2522
-    },
-    {
-      "week_start": "20261203",
-      "week_end": "20261209",
-      "sessions": 516,
-      "totalUsers": 460,
-      "newUsers": 314,
-      "screenPageViews": 2425
-    },
-    {
-      "week_start": "20261210",
-      "week_end": "20261216",
-      "sessions": 394,
-      "totalUsers": 336,
-      "newUsers": 235,
-      "screenPageViews": 2105
-    },
-    {
-      "week_start": "20261217",
-      "week_end": "20261223",
-      "sessions": 501,
-      "totalUsers": 436,
-      "newUsers": 312,
-      "screenPageViews": 2396
+      "week_start": "20261218",
+      "week_end": "20261224",
+      "sessions": 470,
+      "totalUsers": 409,
+      "newUsers": 290,
+      "screenPageViews": 2340
     }
   ],
   "measurement": {
     "recent_dates": [
-      "20261221",
       "20261222",
-      "20261223"
+      "20261223",
+      "20261224"
     ],
     "events": [
       {
         "event": "recruit_view",
         "label": "공고 상세",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          36,
           52,
-          56
+          56,
+          33
         ],
         "alive": true
       },
@@ -196,14 +196,14 @@
         "event": "recruit_list_view",
         "label": "공고 목록",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          146,
           110,
-          158
+          158,
+          125
         ],
         "alive": true
       },
@@ -211,14 +211,14 @@
         "event": "apply_start",
         "label": "지원 시작",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          6,
           4,
-          16
+          16,
+          3
         ],
         "alive": true
       },
@@ -226,14 +226,14 @@
         "event": "apply_resume_selected",
         "label": "이력서 선택",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
           1,
-          1,
-          4
+          4,
+          1
         ],
         "alive": true
       },
@@ -241,14 +241,14 @@
         "event": "apply_click_final",
         "label": "최종 지원",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          1,
           0,
-          5
+          5,
+          1
         ],
         "alive": true
       },
@@ -256,14 +256,14 @@
         "event": "sign_up_start",
         "label": "가입 시작",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          2,
           5,
-          1
+          1,
+          4
         ],
         "alive": true
       },
@@ -271,14 +271,14 @@
         "event": "resume_new_start",
         "label": "이력서 작성",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          0,
           6,
-          2
+          2,
+          1
         ],
         "alive": true
       },
@@ -286,14 +286,14 @@
         "event": "resume_edit_start",
         "label": "이력서 수정",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          0,
           8,
-          17
+          17,
+          8
         ],
         "alive": true
       },
@@ -301,21 +301,19 @@
         "event": "resume_save_click",
         "label": "이력서 저장",
         "dates": [
-          "20261221",
           "20261222",
-          "20261223"
+          "20261223",
+          "20261224"
         ],
         "counts": [
-          0,
           12,
-          18
+          18,
+          4
         ],
         "alive": true
       }
     ],
     "broken": []
   },
-  "alerts": [
-    "세션 급변 — 전일 대비 -38.3%"
-  ]
+  "alerts": []
 }
