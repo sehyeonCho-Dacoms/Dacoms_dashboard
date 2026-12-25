@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:12:37.884444+00:00",
+  "generated_at": "2026-12-25T01:09:09.332853+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261224",
-      "sessions": 54,
-      "totalUsers": 45,
-      "newUsers": 31,
-      "screenPageViews": 296,
-      "engagementRate": 0.537,
-      "averageSessionDuration": 94.7178
+      "sessions": 58,
+      "totalUsers": 47,
+      "newUsers": 34,
+      "screenPageViews": 307,
+      "engagementRate": 0.5345,
+      "averageSessionDuration": 92.1555
     }
   ],
   "by_channel": [
@@ -1899,13 +1899,13 @@
     {
       "date": "20261224",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 36,
-      "totalUsers": 32
+      "sessions": 38,
+      "totalUsers": 33
     },
     {
       "date": "20261224",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 10,
+      "sessions": 11,
       "totalUsers": 7
     },
     {
@@ -1919,6 +1919,12 @@
       "sessionDefaultChannelGroup": "AI Assistant",
       "sessions": 6,
       "totalUsers": 6
+    },
+    {
+      "date": "20261224",
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 1,
+      "totalUsers": 1
     },
     {
       "date": "20261224",
@@ -4404,7 +4410,7 @@
       "date": "20261224",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 36
+      "sessions": 38
     },
     {
       "date": "20261224",
@@ -4428,7 +4434,13 @@
       "date": "20261224",
       "sessionSource": "naver",
       "sessionMedium": "organic",
-      "sessions": 2
+      "sessions": 3
+    },
+    {
+      "date": "20261224",
+      "sessionSource": "facebook.com",
+      "sessionMedium": "referral",
+      "sessions": 1
     },
     {
       "date": "20261224",
@@ -5169,12 +5181,12 @@
     {
       "date": "20261224",
       "deviceCategory": "desktop",
-      "sessions": 31
+      "sessions": 34
     },
     {
       "date": "20261224",
       "deviceCategory": "mobile",
-      "sessions": 23
+      "sessions": 24
     }
   ],
   "events": [
@@ -9166,27 +9178,27 @@
     {
       "date": "20261224",
       "eventName": "page_view",
-      "eventCount": 296
+      "eventCount": 307
     },
     {
       "date": "20261224",
       "eventName": "user_engagement",
-      "eventCount": 219
+      "eventCount": 228
     },
     {
       "date": "20261224",
       "eventName": "recruit_list_view",
-      "eventCount": 125
+      "eventCount": 129
     },
     {
       "date": "20261224",
       "eventName": "scroll",
-      "eventCount": 115
+      "eventCount": 117
     },
     {
       "date": "20261224",
       "eventName": "session_start",
-      "eventCount": 55
+      "eventCount": 60
     },
     {
       "date": "20261224",
@@ -9200,13 +9212,13 @@
     },
     {
       "date": "20261224",
-      "eventName": "recruit_view",
-      "eventCount": 33
+      "eventName": "first_visit",
+      "eventCount": 34
     },
     {
       "date": "20261224",
-      "eventName": "first_visit",
-      "eventCount": 31
+      "eventName": "recruit_view",
+      "eventCount": 33
     },
     {
       "date": "20261224",
@@ -9252,13 +9264,13 @@
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 6808,
-      "userEngagementDuration": 61101
+      "screenPageViews": 6812,
+      "userEngagementDuration": 61137
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4702,
-      "userEngagementDuration": 35675
+      "screenPageViews": 4705,
+      "userEngagementDuration": 35683
     },
     {
       "pagePath": "/recruit/recruitView.do",
@@ -9267,8 +9279,8 @@
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 2091,
-      "userEngagementDuration": 6230
+      "screenPageViews": 2093,
+      "userEngagementDuration": 6236
     },
     {
       "pagePath": "/company/companyList.do",
@@ -9297,7 +9309,7 @@
     },
     {
       "pagePath": "/company/companyViewRecruit.do",
-      "screenPageViews": 258,
+      "screenPageViews": 260,
       "userEngagementDuration": 321
     },
     {
