@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:20:55.067085+00:00",
+  "generated_at": "2026-12-26T00:58:53.912449+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261225",
-      "sessions": 45,
-      "totalUsers": 39,
-      "newUsers": 35,
-      "screenPageViews": 175,
-      "engagementRate": 0.3778,
-      "averageSessionDuration": 72.3039
+      "sessions": 50,
+      "totalUsers": 43,
+      "newUsers": 39,
+      "screenPageViews": 194,
+      "engagementRate": 0.4,
+      "averageSessionDuration": 68.1159
     }
   ],
   "by_channel": [
@@ -1911,20 +1911,20 @@
     {
       "date": "20261225",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 33,
-      "totalUsers": 28
+      "sessions": 34,
+      "totalUsers": 29
     },
     {
       "date": "20261225",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 7,
-      "totalUsers": 7
+      "sessions": 9,
+      "totalUsers": 8
     },
     {
       "date": "20261225",
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 5,
-      "totalUsers": 4
+      "sessions": 7,
+      "totalUsers": 6
     },
     {
       "date": "20261225",
@@ -4428,19 +4428,19 @@
       "date": "20261225",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 33
+      "sessions": 34
     },
     {
       "date": "20261225",
       "sessionSource": "facebook.com",
       "sessionMedium": "referral",
-      "sessions": 5
+      "sessions": 7
     },
     {
       "date": "20261225",
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": 4
+      "sessions": 5
     },
     {
       "date": "20261225",
@@ -4452,7 +4452,7 @@
       "date": "20261225",
       "sessionSource": "naver",
       "sessionMedium": "organic",
-      "sessions": 2
+      "sessions": 3
     },
     {
       "date": "20261225",
@@ -5175,12 +5175,12 @@
     {
       "date": "20261225",
       "deviceCategory": "desktop",
-      "sessions": 28
+      "sessions": 30
     },
     {
       "date": "20261225",
       "deviceCategory": "mobile",
-      "sessions": 17
+      "sessions": 20
     }
   ],
   "events": [
@@ -9197,17 +9197,22 @@
     {
       "date": "20261225",
       "eventName": "page_view",
-      "eventCount": 175
+      "eventCount": 194
     },
     {
       "date": "20261225",
       "eventName": "user_engagement",
-      "eventCount": 119
+      "eventCount": 136
     },
     {
       "date": "20261225",
       "eventName": "scroll",
-      "eventCount": 71
+      "eventCount": 77
+    },
+    {
+      "date": "20261225",
+      "eventName": "session_start",
+      "eventCount": 56
     },
     {
       "date": "20261225",
@@ -9216,13 +9221,8 @@
     },
     {
       "date": "20261225",
-      "eventName": "session_start",
-      "eventCount": 51
-    },
-    {
-      "date": "20261225",
       "eventName": "first_visit",
-      "eventCount": 35
+      "eventCount": 39
     },
     {
       "date": "20261225",
@@ -9263,8 +9263,8 @@
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4664,
-      "userEngagementDuration": 35187
+      "screenPageViews": 4668,
+      "userEngagementDuration": 35203
     },
     {
       "pagePath": "/recruit/recruitView.do",
@@ -9273,13 +9273,13 @@
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 2062,
-      "userEngagementDuration": 6099
+      "screenPageViews": 2064,
+      "userEngagementDuration": 6103
     },
     {
       "pagePath": "/company/companyList.do",
-      "screenPageViews": 415,
-      "userEngagementDuration": 3205
+      "screenPageViews": 427,
+      "userEngagementDuration": 3270
     },
     {
       "pagePath": "/event/eventView.do",
@@ -9328,8 +9328,8 @@
     },
     {
       "pagePath": "/community/communityList.do",
-      "screenPageViews": 96,
-      "userEngagementDuration": 636
+      "screenPageViews": 97,
+      "userEngagementDuration": 643
     },
     {
       "pagePath": "/member/loginFail.do",
