@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:59:58.262436+00:00",
+  "generated_at": "2026-12-30T01:47:45.230167+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261229",
-      "sessions": 108,
-      "totalUsers": 90,
-      "newUsers": 70,
-      "screenPageViews": 541,
-      "engagementRate": 0.5833,
-      "averageSessionDuration": 119.3907
+      "sessions": 119,
+      "totalUsers": 99,
+      "newUsers": 76,
+      "screenPageViews": 614,
+      "engagementRate": 0.6134,
+      "averageSessionDuration": 169.3365
     }
   ],
   "by_channel": [
@@ -1929,20 +1929,14 @@
     {
       "date": "20261229",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 68,
-      "totalUsers": 56
+      "sessions": 78,
+      "totalUsers": 64
     },
     {
       "date": "20261229",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 20,
-      "totalUsers": 18
-    },
-    {
-      "date": "20261229",
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 15,
-      "totalUsers": 15
+      "sessions": 21,
+      "totalUsers": 19
     },
     {
       "date": "20261229",
@@ -1955,6 +1949,12 @@
       "sessionDefaultChannelGroup": "Referral",
       "sessions": 6,
       "totalUsers": 6
+    },
+    {
+      "date": "20261229",
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 3,
+      "totalUsers": 3
     },
     {
       "date": "20261229",
@@ -4470,19 +4470,13 @@
       "date": "20261229",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 68
-    },
-    {
-      "date": "20261229",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 14
+      "sessions": 78
     },
     {
       "date": "20261229",
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": 12
+      "sessions": 13
     },
     {
       "date": "20261229",
@@ -4513,6 +4507,12 @@
       "sessionSource": "naver",
       "sessionMedium": "organic",
       "sessions": 3
+    },
+    {
+      "date": "20261229",
+      "sessionSource": "(not set)",
+      "sessionMedium": "(not set)",
+      "sessions": 2
     },
     {
       "date": "20261229",
@@ -5236,12 +5236,12 @@
     {
       "date": "20261229",
       "deviceCategory": "desktop",
-      "sessions": 69
+      "sessions": 74
     },
     {
       "date": "20261229",
       "deviceCategory": "mobile",
-      "sessions": 38
+      "sessions": 44
     },
     {
       "date": "20261229",
@@ -9228,12 +9228,12 @@
     {
       "date": "20261229",
       "eventName": "page_view",
-      "eventCount": 541
+      "eventCount": 614
     },
     {
       "date": "20261229",
       "eventName": "user_engagement",
-      "eventCount": 426
+      "eventCount": 467
     },
     {
       "date": "20261229",
@@ -9243,42 +9243,42 @@
     {
       "date": "20261229",
       "eventName": "recruit_list_view",
-      "eventCount": 193
+      "eventCount": 213
     },
     {
       "date": "20261229",
       "eventName": "session_start",
-      "eventCount": 111
+      "eventCount": 120
     },
     {
       "date": "20261229",
       "eventName": "first_visit",
-      "eventCount": 70
+      "eventCount": 76
     },
     {
       "date": "20261229",
       "eventName": "recruit_view",
-      "eventCount": 65
+      "eventCount": 74
     },
     {
       "date": "20261229",
       "eventName": "form_start",
-      "eventCount": 53
+      "eventCount": 65
     },
     {
       "date": "20261229",
       "eventName": "form_submit",
-      "eventCount": 50
+      "eventCount": 58
     },
     {
       "date": "20261229",
       "eventName": "resume_new_start",
-      "eventCount": 7
+      "eventCount": 8
     },
     {
       "date": "20261229",
       "eventName": "apply_start",
-      "eventCount": 4
+      "eventCount": 6
     },
     {
       "date": "20261229",
@@ -9287,13 +9287,18 @@
     },
     {
       "date": "20261229",
-      "eventName": "sign_up_start",
-      "eventCount": 3
+      "eventName": "login",
+      "eventCount": 2
     },
     {
       "date": "20261229",
-      "eventName": "login",
+      "eventName": "sign_up_start",
       "eventCount": 2
+    },
+    {
+      "date": "20261229",
+      "eventName": "apply_resume_selected",
+      "eventCount": 1
     },
     {
       "date": "20261229",
@@ -9304,23 +9309,23 @@
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 6523,
-      "userEngagementDuration": 58899
+      "screenPageViews": 6543,
+      "userEngagementDuration": 59009
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4541,
-      "userEngagementDuration": 34087
+      "screenPageViews": 4561,
+      "userEngagementDuration": 34154
     },
     {
       "pagePath": "/recruit/recruitView.do",
-      "screenPageViews": 2307,
-      "userEngagementDuration": 51132
+      "screenPageViews": 2316,
+      "userEngagementDuration": 51290
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 1962,
-      "userEngagementDuration": 6364
+      "screenPageViews": 1978,
+      "userEngagementDuration": 6432
     },
     {
       "pagePath": "/event/eventView.do",
@@ -9329,8 +9334,8 @@
     },
     {
       "pagePath": "/company/companyList.do",
-      "screenPageViews": 345,
-      "userEngagementDuration": 2657
+      "screenPageViews": 346,
+      "userEngagementDuration": 2663
     },
     {
       "pagePath": "/resume/resumeList.do",
@@ -9349,7 +9354,7 @@
     },
     {
       "pagePath": "/company/companyViewRecruit.do",
-      "screenPageViews": 268,
+      "screenPageViews": 267,
       "userEngagementDuration": 290
     },
     {
@@ -9369,7 +9374,7 @@
     },
     {
       "pagePath": "/resume/resumeWrite.do",
-      "screenPageViews": 96,
+      "screenPageViews": 97,
       "userEngagementDuration": 14923
     },
     {
@@ -9379,7 +9384,7 @@
     },
     {
       "pagePath": "/member/loginFail.do",
-      "screenPageViews": 86,
+      "screenPageViews": 87,
       "userEngagementDuration": 28
     },
     {
@@ -9399,13 +9404,13 @@
     },
     {
       "pagePath": "/member/joinGen.do",
-      "screenPageViews": 56,
-      "userEngagementDuration": 2599
+      "screenPageViews": 55,
+      "userEngagementDuration": 2476
     },
     {
       "pagePath": "/member/loginCor.do",
       "screenPageViews": 54,
-      "userEngagementDuration": 234
+      "userEngagementDuration": 233
     },
     {
       "pagePath": "/business/talentPoolList.do",
@@ -9419,8 +9424,8 @@
     },
     {
       "pagePath": "/member/findId.do",
-      "screenPageViews": 26,
-      "userEngagementDuration": 280
+      "screenPageViews": 29,
+      "userEngagementDuration": 302
     },
     {
       "pagePath": "/business/recruitRegistProcess.do",
@@ -9449,8 +9454,8 @@
     },
     {
       "pagePath": "/business/companyInfo.do",
-      "screenPageViews": 14,
-      "userEngagementDuration": 696
+      "screenPageViews": 13,
+      "userEngagementDuration": 201
     },
     {
       "pagePath": "/company/companyViewEvent.do",
@@ -9471,6 +9476,11 @@
       "pagePath": "/business/talentPoolDetail.do",
       "screenPageViews": 11,
       "userEngagementDuration": 45
+    },
+    {
+      "pagePath": "/member/findResult.do",
+      "screenPageViews": 11,
+      "userEngagementDuration": 35
     },
     {
       "pagePath": "/mypageGen/bookmarkCompanyList.do",
@@ -9498,19 +9508,9 @@
       "userEngagementDuration": 76
     },
     {
-      "pagePath": "/business/companyInfoSaveProcess.do",
-      "screenPageViews": 7,
-      "userEngagementDuration": 3
-    },
-    {
       "pagePath": "/business/recruitUpdateProcess.do",
       "screenPageViews": 7,
       "userEngagementDuration": 3
-    },
-    {
-      "pagePath": "/member/findResult.do",
-      "screenPageViews": 7,
-      "userEngagementDuration": 21
     },
     {
       "pagePath": "/mypageGen/withdrawProcess.do",
@@ -9526,6 +9526,11 @@
       "pagePath": "/mypageGen/withdraw.do",
       "screenPageViews": 6,
       "userEngagementDuration": 142
+    },
+    {
+      "pagePath": "/business/companyInfoSaveProcess.do",
+      "screenPageViews": 5,
+      "userEngagementDuration": 3
     },
     {
       "pagePath": "/resume/resumeDeleteProcess.do",
