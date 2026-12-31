@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T16:52:34.040508+00:00",
-  "source_generated_at": "2026-12-30T16:52:33.948771+00:00",
+  "generated_at": "2026-12-31T01:32:19.317461+00:00",
+  "source_generated_at": "2026-12-31T01:32:19.164849+00:00",
   "yesterday": {
     "date": "20261230",
-    "sessions": 77,
-    "totalUsers": 67,
-    "newUsers": 44,
-    "engagementRate": 0.4675,
-    "averageSessionDuration": 122.9,
+    "sessions": 88,
+    "totalUsers": 76,
+    "newUsers": 50,
+    "engagementRate": 0.5,
+    "averageSessionDuration": 118.8,
     "sessions_prev_day": 119,
-    "sessions_dod_pct": -35.3
+    "sessions_dod_pct": -26.1
   },
   "week": {
     "sessions": {
-      "current": 474,
+      "current": 485,
       "previous": 501,
-      "change_pct": -5.4
+      "change_pct": -3.2
     },
     "totalUsers": {
-      "current": 400,
+      "current": 409,
       "previous": 436,
-      "change_pct": -8.3
+      "change_pct": -6.2
     },
     "newUsers": {
-      "current": 300,
+      "current": 306,
       "previous": 312,
-      "change_pct": -3.8
+      "change_pct": -1.9
     },
     "screenPageViews": {
-      "current": 2237,
+      "current": 2285,
       "previous": 2396,
-      "change_pct": -6.6
+      "change_pct": -4.6
     },
     "engagementRate": {
-      "current": 0.4834,
+      "current": 0.4881,
       "previous": 0.6057,
-      "change_pct": -20.2
+      "change_pct": -19.4
     },
     "averageSessionDuration": {
-      "current": 121.1026,
+      "current": 120.5176,
       "previous": 164.1772,
-      "change_pct": -26.2
+      "change_pct": -26.6
     }
   },
   "window": {
@@ -57,45 +57,45 @@
   "channels": [
     {
       "channel": "Direct",
-      "current": 306,
+      "current": 311,
       "previous": 322,
-      "change_pct": -5.0,
-      "share_pct": 63.7
+      "change_pct": -3.4,
+      "share_pct": 63.3
     },
     {
       "channel": "Organic Search",
-      "current": 102,
+      "current": 106,
       "previous": 141,
-      "change_pct": -27.7,
-      "share_pct": 21.2
+      "change_pct": -24.8,
+      "share_pct": 21.6
     },
     {
       "channel": "Organic Social",
       "current": 31,
       "previous": 6,
       "change_pct": 416.7,
-      "share_pct": 6.5
+      "share_pct": 6.3
     },
     {
       "channel": "Referral",
-      "current": 17,
+      "current": 19,
       "previous": 11,
-      "change_pct": 54.5,
-      "share_pct": 3.5
+      "change_pct": 72.7,
+      "share_pct": 3.9
     },
     {
       "channel": "AI Assistant",
       "current": 13,
       "previous": 10,
       "change_pct": 30.0,
-      "share_pct": 2.7
+      "share_pct": 2.6
     },
     {
       "channel": "Unassigned",
       "current": 11,
       "previous": 11,
       "change_pct": 0.0,
-      "share_pct": 2.3
+      "share_pct": 2.2
     }
   ],
   "instagram_referral": {
@@ -164,10 +164,10 @@
     {
       "week_start": "20261224",
       "week_end": "20261230",
-      "sessions": 474,
-      "totalUsers": 400,
-      "newUsers": 300,
-      "screenPageViews": 2237
+      "sessions": 485,
+      "totalUsers": 409,
+      "newUsers": 306,
+      "screenPageViews": 2285
     }
   ],
   "measurement": {
@@ -188,7 +188,7 @@
         "counts": [
           37,
           75,
-          53
+          58
         ],
         "alive": true
       },
@@ -203,7 +203,7 @@
         "counts": [
           102,
           215,
-          130
+          148
         ],
         "alive": true
       },
@@ -218,7 +218,7 @@
         "counts": [
           1,
           6,
-          10
+          11
         ],
         "alive": true
       },
@@ -293,7 +293,7 @@
         "counts": [
           4,
           1,
-          7
+          8
         ],
         "alive": true
       },
@@ -315,7 +315,5 @@
     ],
     "broken": []
   },
-  "alerts": [
-    "세션 급변 — 전일 대비 -35.3%"
-  ]
+  "alerts": []
 }
