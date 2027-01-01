@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:01:34.875608+00:00",
+  "generated_at": "2027-01-01T01:49:09.488625+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20261231",
-      "sessions": 50,
-      "totalUsers": 44,
-      "newUsers": 32,
-      "screenPageViews": 248,
-      "engagementRate": 0.52,
-      "averageSessionDuration": 80.0871
+      "sessions": 57,
+      "totalUsers": 49,
+      "newUsers": 36,
+      "screenPageViews": 311,
+      "engagementRate": 0.5263,
+      "averageSessionDuration": 133.945
     }
   ],
   "by_channel": [
@@ -1953,20 +1953,20 @@
     {
       "date": "20261231",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 31,
-      "totalUsers": 28
+      "sessions": 36,
+      "totalUsers": 32
     },
     {
       "date": "20261231",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 16,
-      "totalUsers": 14
+      "sessions": 18,
+      "totalUsers": 15
     },
     {
       "date": "20261231",
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 5,
-      "totalUsers": 5
+      "sessions": 2,
+      "totalUsers": 2
     },
     {
       "date": "20261231",
@@ -4500,19 +4500,19 @@
       "date": "20261231",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 31
+      "sessions": 36
     },
     {
       "date": "20261231",
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": 13
+      "sessions": 14
     },
     {
       "date": "20261231",
-      "sessionSource": "(not set)",
-      "sessionMedium": "(not set)",
-      "sessions": 3
+      "sessionSource": "m.search.naver.com",
+      "sessionMedium": "referral",
+      "sessions": 2
     },
     {
       "date": "20261231",
@@ -4523,12 +4523,6 @@
     {
       "date": "20261231",
       "sessionSource": "facebook.com",
-      "sessionMedium": "referral",
-      "sessions": 1
-    },
-    {
-      "date": "20261231",
-      "sessionSource": "m.search.naver.com",
       "sessionMedium": "referral",
       "sessions": 1
     },
@@ -5259,12 +5253,12 @@
     {
       "date": "20261231",
       "deviceCategory": "desktop",
-      "sessions": 40
+      "sessions": 44
     },
     {
       "date": "20261231",
       "deviceCategory": "mobile",
-      "sessions": 10
+      "sessions": 13
     }
   ],
   "events": [
@@ -9266,47 +9260,47 @@
     {
       "date": "20261231",
       "eventName": "page_view",
-      "eventCount": 248
+      "eventCount": 311
     },
     {
       "date": "20261231",
       "eventName": "user_engagement",
-      "eventCount": 197
+      "eventCount": 253
     },
     {
       "date": "20261231",
       "eventName": "scroll",
-      "eventCount": 134
+      "eventCount": 144
     },
     {
       "date": "20261231",
       "eventName": "recruit_list_view",
-      "eventCount": 80
+      "eventCount": 112
     },
     {
       "date": "20261231",
       "eventName": "session_start",
-      "eventCount": 53
-    },
-    {
-      "date": "20261231",
-      "eventName": "first_visit",
-      "eventCount": 32
+      "eventCount": 60
     },
     {
       "date": "20261231",
       "eventName": "recruit_view",
-      "eventCount": 29
+      "eventCount": 46
+    },
+    {
+      "date": "20261231",
+      "eventName": "first_visit",
+      "eventCount": 36
     },
     {
       "date": "20261231",
       "eventName": "form_submit",
-      "eventCount": 20
+      "eventCount": 22
     },
     {
       "date": "20261231",
       "eventName": "form_start",
-      "eventCount": 19
+      "eventCount": 21
     },
     {
       "date": "20261231",
@@ -9327,23 +9321,23 @@
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 6421,
-      "userEngagementDuration": 57698
+      "screenPageViews": 6454,
+      "userEngagementDuration": 57887
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4557,
-      "userEngagementDuration": 35053
+      "screenPageViews": 4567,
+      "userEngagementDuration": 35131
     },
     {
       "pagePath": "/recruit/recruitView.do",
-      "screenPageViews": 2267,
-      "userEngagementDuration": 50834
+      "screenPageViews": 2284,
+      "userEngagementDuration": 50955
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 1975,
-      "userEngagementDuration": 6420
+      "screenPageViews": 1977,
+      "userEngagementDuration": 6426
     },
     {
       "pagePath": "/event/eventView.do",
@@ -9352,8 +9346,8 @@
     },
     {
       "pagePath": "/company/companyList.do",
-      "screenPageViews": 345,
-      "userEngagementDuration": 2649
+      "screenPageViews": 346,
+      "userEngagementDuration": 2651
     },
     {
       "pagePath": "/resume/resumeList.do",
