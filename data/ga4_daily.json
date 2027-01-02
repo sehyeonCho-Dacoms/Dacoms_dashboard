@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:11:12.110138+00:00",
+  "generated_at": "2027-01-02T01:51:14.346735+00:00",
   "timezone": "Asia/Seoul",
   "property_id": "***",
   "range_days": 56,
@@ -501,12 +501,12 @@
     },
     {
       "date": "20270101",
-      "sessions": 40,
-      "totalUsers": 36,
-      "newUsers": 26,
-      "screenPageViews": 87,
-      "engagementRate": 0.3,
-      "averageSessionDuration": 56.2001
+      "sessions": 44,
+      "totalUsers": 40,
+      "newUsers": 29,
+      "screenPageViews": 129,
+      "engagementRate": 0.3409,
+      "averageSessionDuration": 88.3035
     }
   ],
   "by_channel": [
@@ -1965,14 +1965,14 @@
     {
       "date": "20270101",
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 27,
-      "totalUsers": 24
+      "sessions": 30,
+      "totalUsers": 27
     },
     {
       "date": "20270101",
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 5,
-      "totalUsers": 5
+      "sessions": 6,
+      "totalUsers": 6
     },
     {
       "date": "20270101",
@@ -4530,13 +4530,13 @@
       "date": "20270101",
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": 27
+      "sessions": 30
     },
     {
       "date": "20270101",
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": 4
+      "sessions": 5
     },
     {
       "date": "20270101",
@@ -5289,12 +5289,12 @@
     {
       "date": "20270101",
       "deviceCategory": "desktop",
-      "sessions": 22
+      "sessions": 23
     },
     {
       "date": "20270101",
       "deviceCategory": "mobile",
-      "sessions": 18
+      "sessions": 21
     }
   ],
   "events": [
@@ -9291,37 +9291,47 @@
     {
       "date": "20270101",
       "eventName": "page_view",
-      "eventCount": 87
+      "eventCount": 129
     },
     {
       "date": "20270101",
       "eventName": "user_engagement",
-      "eventCount": 55
+      "eventCount": 80
     },
     {
       "date": "20270101",
       "eventName": "session_start",
-      "eventCount": 40
-    },
-    {
-      "date": "20270101",
-      "eventName": "first_visit",
-      "eventCount": 26
+      "eventCount": 44
     },
     {
       "date": "20270101",
       "eventName": "scroll",
-      "eventCount": 23
+      "eventCount": 41
     },
     {
       "date": "20270101",
       "eventName": "recruit_list_view",
-      "eventCount": 15
+      "eventCount": 39
+    },
+    {
+      "date": "20270101",
+      "eventName": "first_visit",
+      "eventCount": 29
+    },
+    {
+      "date": "20270101",
+      "eventName": "form_submit",
+      "eventCount": 6
     },
     {
       "date": "20270101",
       "eventName": "recruit_view",
-      "eventCount": 2
+      "eventCount": 6
+    },
+    {
+      "date": "20270101",
+      "eventName": "form_start",
+      "eventCount": 5
     },
     {
       "date": "20270101",
@@ -9332,28 +9342,33 @@
       "date": "20270101",
       "eventName": "resume_save_click",
       "eventCount": 1
+    },
+    {
+      "date": "20270101",
+      "eventName": "sign_up_start",
+      "eventCount": 1
     }
   ],
   "top_pages": [
     {
       "pagePath": "/recruit/recruitList.do",
-      "screenPageViews": 6357,
-      "userEngagementDuration": 56966
+      "screenPageViews": 6381,
+      "userEngagementDuration": 57157
     },
     {
       "pagePath": "/main/main.do",
-      "screenPageViews": 4523,
-      "userEngagementDuration": 34729
+      "screenPageViews": 4528,
+      "userEngagementDuration": 34740
     },
     {
       "pagePath": "/recruit/recruitView.do",
-      "screenPageViews": 2228,
-      "userEngagementDuration": 49894
+      "screenPageViews": 2232,
+      "userEngagementDuration": 49961
     },
     {
       "pagePath": "/member/loginGen.do",
-      "screenPageViews": 1962,
-      "userEngagementDuration": 6343
+      "screenPageViews": 1970,
+      "userEngagementDuration": 6351
     },
     {
       "pagePath": "/event/eventView.do",
@@ -9437,8 +9452,8 @@
     },
     {
       "pagePath": "/member/joinGen.do",
-      "screenPageViews": 54,
-      "userEngagementDuration": 2473
+      "screenPageViews": 55,
+      "userEngagementDuration": 2477
     },
     {
       "pagePath": "/business/talentPoolList.do",

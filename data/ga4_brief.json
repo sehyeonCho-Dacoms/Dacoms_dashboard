@@ -1,46 +1,46 @@
 {
-  "generated_at": "2027-01-01T17:11:12.203492+00:00",
-  "source_generated_at": "2027-01-01T17:11:12.110138+00:00",
+  "generated_at": "2027-01-02T01:51:14.429748+00:00",
+  "source_generated_at": "2027-01-02T01:51:14.346735+00:00",
   "yesterday": {
     "date": "20270101",
-    "sessions": 40,
-    "totalUsers": 36,
-    "newUsers": 26,
-    "engagementRate": 0.3,
-    "averageSessionDuration": 56.2,
+    "sessions": 44,
+    "totalUsers": 40,
+    "newUsers": 29,
+    "engagementRate": 0.3409,
+    "averageSessionDuration": 88.3,
     "sessions_prev_day": 57,
-    "sessions_dod_pct": -29.8
+    "sessions_dod_pct": -22.8
   },
   "week": {
     "sessions": {
-      "current": 474,
+      "current": 478,
       "previous": 466,
-      "change_pct": 1.7
+      "change_pct": 2.6
     },
     "totalUsers": {
-      "current": 404,
+      "current": 408,
       "previous": 407,
-      "change_pct": -0.7
+      "change_pct": 0.2
     },
     "newUsers": {
-      "current": 295,
+      "current": 298,
       "previous": 304,
-      "change_pct": -3.0
+      "change_pct": -2.0
     },
     "screenPageViews": {
-      "current": 2182,
+      "current": 2224,
       "previous": 2297,
-      "change_pct": -5.0
+      "change_pct": -3.2
     },
     "engagementRate": {
-      "current": 0.4693,
+      "current": 0.4751,
       "previous": 0.5994,
-      "change_pct": -21.7
+      "change_pct": -20.7
     },
     "averageSessionDuration": {
-      "current": 116.8282,
+      "current": 121.4144,
       "previous": 160.5691,
-      "change_pct": -27.2
+      "change_pct": -24.4
     }
   },
   "window": {
@@ -57,16 +57,16 @@
   "channels": [
     {
       "channel": "Direct",
-      "current": 302,
+      "current": 305,
       "previous": 322,
-      "change_pct": -6.2,
-      "share_pct": 63.7
+      "change_pct": -5.3,
+      "share_pct": 63.8
     },
     {
       "channel": "Organic Search",
-      "current": 109,
+      "current": 110,
       "previous": 112,
-      "change_pct": -2.7,
+      "change_pct": -1.8,
       "share_pct": 23.0
     },
     {
@@ -164,10 +164,10 @@
     {
       "week_start": "20261226",
       "week_end": "20270101",
-      "sessions": 474,
-      "totalUsers": 404,
-      "newUsers": 295,
-      "screenPageViews": 2182
+      "sessions": 478,
+      "totalUsers": 408,
+      "newUsers": 298,
+      "screenPageViews": 2224
     }
   ],
   "measurement": {
@@ -188,7 +188,7 @@
         "counts": [
           58,
           46,
-          2
+          6
         ],
         "alive": true
       },
@@ -203,7 +203,7 @@
         "counts": [
           148,
           112,
-          15
+          39
         ],
         "alive": true
       },
@@ -263,9 +263,9 @@
         "counts": [
           2,
           1,
-          0
+          1
         ],
-        "alive": false
+        "alive": true
       },
       {
         "event": "resume_new_start",
@@ -317,12 +317,11 @@
       "지원 시작",
       "이력서 선택",
       "최종 지원",
-      "가입 시작",
       "이력서 작성"
     ]
   },
   "alerts": [
-    "계측 끊김 의심 — 지원 시작, 이력서 선택, 최종 지원, 가입 시작, 이력서 작성 (20270101 0건)",
-    "참여율 이상치 30.0% — GA4 미확정 데이터일 수 있음"
+    "계측 끊김 의심 — 지원 시작, 이력서 선택, 최종 지원, 이력서 작성 (20270101 0건)",
+    "참여율 이상치 34.1% — GA4 미확정 데이터일 수 있음"
   ]
 }
